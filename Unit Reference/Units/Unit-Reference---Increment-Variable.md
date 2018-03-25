@@ -9,8 +9,6 @@ The unit operates like a union of the Get and Set Variable nodes Bolt already of
 The output ports are somewhat different.
 
 **Output Ports**
-| Port |  |
-|--|--|
-| pre | Specifies what the numerical variable was before it was incremented.  To be clear, this means that the _actual variable_ will be 1 greater than the value of pre.  This is consistent with C#'s ++X behavior. |
-| post| Specifies what the numerical variable is after it is incremented.  If one was to do a "Get Variable" after the increment, they would get this modified value.  This is consistent with C#'s X++ behavior. |
+* **pre** : Specifies what the numerical variable was before it was incremented.  To be clear, this means that the _actual variable_ will be 1 greater than the value of pre.  This is consistent with C#'s ++X behavior. |
+* **post** : Specifies what the numerical variable is after it is incremented.  If one was to do a "Get Variable" after the increment, they would get this modified value.  This is consistent with C#'s X++ behavior. |
 
