@@ -6,6 +6,11 @@ The  **Increment Variable** node is a convenience node roughly equivalent to the
 
 The unit operates like a union of the Get and Set Variable nodes Bolt already offers.  Of particular note, the unit takes a _control flow_ input.  This is for convenience, allowing the user to specify when the increment should take place and to maintain the convention that variables should only change when the user indicates they should.
 
-The output ports are somewhat different.  In addition to the output control flow, the "pre" output specifies what the numerical variable was before it was incremented.  To be clear, this means that the _actual variable_ will be 1 greater than the value of pre.  This is consistent with C#'s ++X behavior.
+The output ports are somewhat different.
 
-The "post" output specifies what the numerical variable is after it is incremented.  If one was to do a "Get Variable" after the increment, they would get this modified value.  This is consistent with C#'s X++ behavior.
+**Output Ports**
+| Port |  |
+|--|--|
+| pre | Specifies what the numerical variable was before it was incremented.  To be clear, this means that the _actual variable_ will be 1 greater than the value of pre.  This is consistent with C#'s ++X behavior. |
+| post| Specifies what the numerical variable is after it is incremented.  If one was to do a "Get Variable" after the increment, they would get this modified value.  This is consistent with C#'s X++ behavior. |
+
