@@ -5,6 +5,7 @@
         * [Polarity](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Polarity)
         * [Between](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Between)
         * [Edge Trigger](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Edge-Trigger)
+        * [Do Once](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Do-Once)
     * Variables
         * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
         * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
