@@ -3,7 +3,7 @@
     * Logic
         * [Gate](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Gate)
         * [Polarity](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Polarity)
-        * [Polarity](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Between)
+        * [Between](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Between)
     * Variables
         * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
         * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
