@@ -1,6 +1,13 @@
 # Null Check (variant)
 Boolean out null check, with both a True and False output node
 
+# Change Detect
+
+# On Variable Changed
+
+---
+
+
 # Random Number List
 Inputs:  
 Enter (flow)  
