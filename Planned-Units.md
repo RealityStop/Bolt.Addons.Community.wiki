@@ -3,6 +3,8 @@
 
 ## On Variable Changed
 
+## Bit operations
+
 ---
 # (Silence) units
 
