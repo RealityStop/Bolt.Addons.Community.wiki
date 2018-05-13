@@ -1,5 +1,3 @@
-## Null Check (variant)
-Boolean out null check, with both a True and False output node
 
 ## Change Detect
 
