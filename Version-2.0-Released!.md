@@ -19,6 +19,8 @@ In addition, most nodes have moved under the /Community label in the Fuzzy Finde
 Jason has had standing contributor access to the project for some time, but with this release he has put together the first feature package for the Community project: Return Events.  These have been featured in the Ludiq macro section for some time, but Jason upgraded them to custom units with variable argument counts and brought them to the project.  You'll find them in the **Events** package.
 ![](https://i.imgur.com/S7JRKIT.png)
 
+In addition, we've put together a small example scene to demonstrate the units, which you will also find in the list of binaries to download.  
+
 ## Significant architectural changes
 
 With the addition of Jason's extensions, it became readily apparent that the existing architecture for the Community project did not scale well to handle the additional incoming content.  We think we've devised a new system that should carry us going forward, but it requires a few changes in your projects.
