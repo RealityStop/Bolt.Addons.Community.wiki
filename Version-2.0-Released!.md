@@ -25,7 +25,7 @@ In addition, we've put together a small example scene to demonstrate the units, 
 
 With the addition of Jason's extensions, it became readily apparent that the existing architecture for the Community project did not scale well to handle the additional incoming content.  We think we've devised a new system that should carry us going forward, but it requires a few changes in your projects.
 
-The `Bolt.Addons.Community.Logic`, `Bolt.Addons.Community.Math, and `Bolt.Addons.Community.Variables` are now found under the **Fundamentals** package, and are now one runtime .dll and one editor .dll.  The aim of this package is convenience units that are entirely standalone, but extend the existing Bolt experience with simple extensions.
+The `Bolt.Addons.Community.Logic`, `Bolt.Addons.Community.Math`, and `Bolt.Addons.Community.Variables` are now found under the **Fundamentals** package, and are now one runtime .dll and one editor .dll.  The aim of this package is convenience units that are entirely standalone, but extend the existing Bolt experience with simple extensions.
 
 However, due to the way .UnityPackages work, we need to remove the old .dlls from existing projects.  To this end, we offer the **Fundamentals Upgrade Pack**, which includes empty dlls that will blank out the old dlls, preventing duplicate content in your fuzzy finder.  If you have never used a Community pack before, there is no need to install the upgrade Pack, as you have no pre-existing dlls to overwrite.
 
