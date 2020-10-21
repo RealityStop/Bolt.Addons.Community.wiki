@@ -11,3 +11,4 @@
         * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
         * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
 * [Custom Unit Creation Guide](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Custom-Unit-Creation-Guide)
+    * [Storing Data](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Storing-Data)
