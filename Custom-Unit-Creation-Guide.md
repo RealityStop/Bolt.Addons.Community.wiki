@@ -1,0 +1,1 @@
+Bolt custom units are a complex beast.  Reference information is stored here
