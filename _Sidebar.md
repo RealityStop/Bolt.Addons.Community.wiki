@@ -12,3 +12,6 @@
         * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
 * [Custom Unit Creation Guide](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Custom-Unit-Creation-Guide)
     * [Storing Data](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Storing-Data)
+    * [Basic Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Basic-Unit)
+    * [Wait Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Wait-Units)
+    * [Relations](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Relations)
