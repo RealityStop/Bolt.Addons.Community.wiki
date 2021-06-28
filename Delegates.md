@@ -2,6 +2,8 @@ Delegates are a way to create and invoke methods by reference. As the name sugge
 
 You may have seen some inaccessible ports before. Perhaps, labeled as "callback", "getter", "setter", "On Click", and so forth. The only way to utilize these, are to create a C# script for them. We have developed a set of units and a wrapper that does this for you. You create a Delegate Asset that can generate native C# wrappers that the delegate units use.
 
+## Types of Delegates
+
 There are two types of delegates:
 
 **Actions** - A delegate with no return values. These must be a type of void.
@@ -9,6 +11,8 @@ There are two types of delegates:
 **Funcs** - A delegate with a return value.
 
 Each delegate has a Delegate Unit, an Invoke Unit, and a Bind and Unbind Unit. These units are auto populated into the `Community > Control > Delegates` folder in the Fuzzy Finder, under the delegate types Namespace.
+
+***
 
 ## Creating a Delegate Type
 
