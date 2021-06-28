@@ -1,1 +1,3 @@
---- filler
+We have the ability to directly reference machines like classes, but graphs don't have functions built into there declaration. We can get around this by combining a Sub Graph/Super Unit, a Delegate, and the ability to reference machines as instances.
+
+First, create a variable. Any name is fine. It's beneficial to give some sort of indicator it's for a function, not a variable, we'll use an asterisk. The variables will always be null prior to entering Play Mode, so don't set the type.
