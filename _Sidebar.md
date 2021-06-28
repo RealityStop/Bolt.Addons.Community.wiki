@@ -7,6 +7,7 @@
         * [Edge Trigger](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Edge-Trigger)
         * [Do Once](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Do-Once)
         * [Latch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Latch)
+        * [Query](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Query)
         * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Delegates)
     * Variables
         * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
