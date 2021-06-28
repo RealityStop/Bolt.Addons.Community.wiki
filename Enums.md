@@ -1,1 +1,1 @@
---- filler
+Enums are a constant list of named values paired to an index. You may generate a custom Enum to a C# Script by creating an Enum Asset.
