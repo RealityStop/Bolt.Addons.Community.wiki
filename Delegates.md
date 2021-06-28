@@ -8,10 +8,20 @@ There are two types of delegates:
 
 **Funcs** - A delegate with a return value.
 
-Each delegate has a Delegate Unit, an Invoke Unit, and a Bind and Unbind Unit. These units are auto populated into the **Community > Control > Delegates** folder in the Fuzzy Finder, under the delegate types Namespace.
+Each delegate has a Delegate Unit, an Invoke Unit, and a Bind and Unbind Unit. These units are auto populated into the `Community > Control > Delegates` folder in the Fuzzy Finder, under the delegate types Namespace.
 
 ## Creating a Delegate Type
 
-It is important that all delegates work on all platforms. Generating to C# was the best option. Therefore, you must first create a new delegate asset to compile a wrapper, for use in graphs. In the Project Window, right click and select: **Visual Scripting > Community > Delegate**
+It is important that all delegates work on all platforms. Generating to C# was the best option to ensure complete AOT safety without jumping through hoops. Therefore, you must first create a new delegate asset to compile a wrapper, for use in graphs. 
+
+In the Project Window, right click and select `Visual Scripting > Community > Delegate`
 
 ![Delegates](https://user-images.githubusercontent.com/7036136/123655397-ef36ab80-d7fc-11eb-8255-46ce7314c82b.png)
+
+Selecting a type will be based on what units you are using, and their requirements. 
+
+If a type has generic parameters, you will be required to fill out each parameter below the type.
+
+![Delegate With Constraint](https://user-images.githubusercontent.com/7036136/123659935-2eff9200-d801-11eb-9698-2a5d599938e8.png)
+
+If you are satisfied with what you've done, you may compile using the [Compiler Utility](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler).
