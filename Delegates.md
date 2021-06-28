@@ -30,5 +30,5 @@ You do not need to regenerate units. All uses of the wrappers and the populated 
 
 ## Creating a Delegate
 
-To create a delegate of your wrapped delegate type, it will be labeled as it would be shown in C#. For instance, an Action<int> is displayed in the fuzzy as Action<int>. You may change the units type be selecting the unit, and looking at the inspector, then choosing a new one from the drop down.
+To create a delegate of your wrapped delegate type, it will be labeled as the type name, then the parameters in parenthesis. For instance, an Action<int, Vector2> is displayed in the fuzzy as Action (int, Vector2). You may change the units type be selecting the unit, and looking at the inspector, then choosing a new one from the drop down.
 
