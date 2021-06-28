@@ -15,3 +15,5 @@
     * [Basic Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Basic-Unit)
     * [Wait Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Wait-Units)
     * [Relations](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Relations)
+* [Tips & Tricks](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Custom-Unit-Creation-Guide)
+    * [Graph Functions](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Storing-Data)
