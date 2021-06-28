@@ -14,7 +14,6 @@
 * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegates)
     * [Actions](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Actions)
     * [Funcs](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Funcs)
-    * [Delegate Generator](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegate-Generator)
 * [Custom Unit Creation Guide](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Custom-Unit-Creation-Guide)
     * [Storing Data](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Storing-Data)
     * [Basic Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Basic-Unit)
