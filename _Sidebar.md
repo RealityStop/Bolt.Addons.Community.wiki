@@ -1,5 +1,8 @@
 * [Overview](https://github.com/RealityStop/Bolt.Addons.Community/wiki)
 * [Unit Reference](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference)
+    * Graphs
+    * Control
+        * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Delegates)
     * Logic
         * [Gate](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Gate)
         * [Polarity](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Polarity)
@@ -7,8 +10,6 @@
         * [Edge Trigger](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Edge-Trigger)
         * [Do Once](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Do-Once)
         * [Latch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Latch)
-        * [Query](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Query)
-        * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Delegates)
     * Variables
         * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
         * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
