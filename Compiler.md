@@ -1,4 +1,4 @@
-To compile your asset changes to C# scripts, it is beneficial to do them all at once. Therefore if you open up the UVS Utilities Window, you will find a button that compiles a assets.
+To compile your asset changes to C# scripts, it is beneficial to do them all at once. Therefore if you open up the UVS Utilities Window, you will find a button that compiles all assets.
 
 All scripts are categorized under their appropriate folder in `Assets/Bolt.Addons.Generated/Scripts`.
 
