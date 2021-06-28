@@ -12,6 +12,8 @@ There are two types of delegates:
 
 Each delegate has a Delegate Unit, an Invoke Unit, and a Bind and Unbind Unit. These units are auto populated into the `Community > Control > Delegates` folder in the Fuzzy Finder, under the delegate types Namespace.
 
+
+
 ## Creating a Delegate Type
 
 It is important that all delegates work on all platforms. Generating to C# was the best option to ensure complete AOT safety without jumping through hoops. Therefore, you must first create a new delegate asset to compile a wrapper, for use in graphs. 
@@ -29,6 +31,8 @@ If a type has generic parameters, you will be required to fill out each paramete
 If you are satisfied with what you've done, you may compile using the [Compiler Utility](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler). All Delegates C# scripts, are compiled into `"Assets/Bolt.Addons.Generated/Scripts/Delegates"` folder. You may move the C# file out of the folder and delete the asset if you choose. The scripts folder is deleted every compilation, and rewritten again. Therefore any manual changes will not retain unless moved.
 
 You do not need to regenerate units. All uses of the wrappers and the populated fuzzy finder, are dynamic.
+
+
 
 ## Creating a Delegate
 
