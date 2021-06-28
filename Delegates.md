@@ -2,5 +2,6 @@ Delegates are a way to create and invoke methods by reference. As the name sugge
 
 You may have seen some inaccessible ports before. Perhaps, labeled as "callback", "getter", "setter", "On Click", and so forth. The only way to utilize these, are to create a C# script for them. We have developed a set of units and a wrapper that does this for you. You create a Delegate Asset that can generate native C# wrappers that the delegate units use.
 
-DELEGATE ASSETS
-UNITS
+See more:
+* [Delegate Assets](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegate-Assets)
+* [Delegate Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegate-Units)
