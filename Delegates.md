@@ -6,4 +6,4 @@ There are two types of delegates:
 
 [Actions](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Actions) - A delegate with no return values. These must be a type of void.
 
-[Funcs](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Funcs)- A delegate with a return value.
+[Funcs](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Funcs) - A delegate with a return value.
