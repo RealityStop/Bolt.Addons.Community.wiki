@@ -4,6 +4,6 @@ You may have seen some inaccessible ports before. Perhaps, labeled as "callback"
 
 There are two types of delegates:
 
-Actions - A delegate with no return values. These must be a type of void.
+[Actions](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Actions) - A delegate with no return values. These must be a type of void.
 
 Funcs - A delegate with a return value.
