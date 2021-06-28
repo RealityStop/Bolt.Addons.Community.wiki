@@ -7,3 +7,5 @@ There are two types of delegates:
 [Actions](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Actions) - A delegate with no return values. These must be a type of void.
 
 [Funcs](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Funcs) - A delegate with a return value.
+
+Each delegate has a Delegate Unit, an Invoke Unit, and a Bind and Unbind Unit. These units are auto populated into the * Community > Control > Delegates * folder in the Fuzzy Finder, under the delegate types Namespace.
