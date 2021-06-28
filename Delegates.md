@@ -25,3 +25,10 @@ If a type has generic parameters, you will be required to fill out each paramete
 ![Delegate With Constraint](https://user-images.githubusercontent.com/7036136/123659935-2eff9200-d801-11eb-9698-2a5d599938e8.png)
 
 If you are satisfied with what you've done, you may compile using the [Compiler Utility](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler). All Delegates C# scripts, are compiled into `"Assets/Bolt.Addons.Generated/Scripts/Delegates"` folder. You may move the C# file out of the folder and delete the asset if you choose. The scripts folder is deleted every compilation, and rewritten again. Therefore any manual changes will not retain unless moved.
+
+You do not need to regenerate units. All uses of the wrappers and the populated fuzzy finder, are dynamic.
+
+## Creating a Delegate
+
+To create a delegate of your wrapped delegate type, it will be labeled as it would be shown in C#. For instance, an Action<int> is displayed in the fuzzy as Action<int>. You may change the units type be selecting the unit, and looking at the inspector, then choosing a new one from the drop down.
+
