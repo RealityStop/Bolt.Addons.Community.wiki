@@ -15,6 +15,7 @@
 * [Enums](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Enums)
 * [C# Objects](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Objects)
 * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegates)
+    * [Assets](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegate-Assets)
 * [Utilities](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Utilities)
     * [Selection to Macro](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Selection-to-Macro)
     * [Compiler](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler)
