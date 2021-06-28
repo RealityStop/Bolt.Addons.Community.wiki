@@ -13,3 +13,5 @@ Each delegate has a Delegate Unit, an Invoke Unit, and a Bind and Unbind Unit. T
 ## Creating a Delegate Type
 
 It is important that all delegates work on all platforms. Generating to C# was the best option. Therefore, you must first create a new delegate asset to compile a wrapper, for use in graphs. In the Project Window, right click and select: **Visual Scripting > Community > Delegate**
+
+![Delegates](https://user-images.githubusercontent.com/7036136/123655397-ef36ab80-d7fc-11eb-8255-46ce7314c82b.png)
