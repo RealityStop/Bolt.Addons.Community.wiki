@@ -2,7 +2,9 @@ Delegates are a way to create and invoke methods by reference. As the name sugge
 
 You may have seen some inaccessible ports before. Perhaps, labeled as "callback", "getter", "setter", "On Click", and so forth. The only way to utilize these, are to create a C# script for them. We have developed a set of units and a wrapper that does this for you. You create a Delegate Asset that can generate native C# wrappers that the delegate units use.
 
-## Types of Delegates
+# DELEGATE ASSETS
+
+## Types
 
 There are two types of delegates:
 
@@ -12,27 +14,29 @@ There are two types of delegates:
 
 Each delegate has a Delegate Unit, an Invoke Unit, and a Bind and Unbind Unit. These units are auto populated into the `Community > Control > Delegates` folder in the Fuzzy Finder, under the delegate types Namespace.
 
+## Create a Delegate
 
+To ensure all delegates work the same on all platforms, it was decided, generating to C# was the best option. In order to utilize a delegate, you must first create a new delegate asset to compile a wrapper, for use in graphs. Selecting a type will be based on what units you are using, and their requirements. You will be able to find them by inspecting the unit port for its type.
 
-## Creating a Delegate Type
-
-It is important that all delegates work on all platforms. Generating to C# was the best option to ensure complete AOT safety without jumping through hoops. Therefore, you must first create a new delegate asset to compile a wrapper, for use in graphs. 
-
-In the Project Window, right click and select `Visual Scripting > Community > Delegate`
+In the Project Window, right click and select `Visual Scripting > Community > Delegate` to create a new Delegate Asset.
 
 ![Delegates](https://user-images.githubusercontent.com/7036136/123655397-ef36ab80-d7fc-11eb-8255-46ce7314c82b.png)
 
-Selecting a type will be based on what units you are using, and their requirements. 
+***
 
-If a type has generic parameters, you will be required to fill out each parameter below the type.
+### Generic Parameters
+
+If a type has generic parameters, you will be required to fill out each parameter below the type. You are not required to know the types allowed for the constraint. They are automatically filtered based on the constraint type.
 
 ![Delegate With Constraint](https://user-images.githubusercontent.com/7036136/123659935-2eff9200-d801-11eb-9698-2a5d599938e8.png)
+
+## Compile
 
 If you are satisfied with what you've done, you may compile using the [Compiler Utility](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler). All Delegates C# scripts, are compiled into `"Assets/Bolt.Addons.Generated/Scripts/Delegates"` folder. You may move the C# file out of the folder and delete the asset if you choose. The scripts folder is deleted every compilation, and rewritten again. Therefore any manual changes will not retain unless moved.
 
 You do not need to regenerate units. All uses of the wrappers and the populated fuzzy finder, are dynamic.
 
-
+# UNITS
 
 ## Creating a Delegate
 
