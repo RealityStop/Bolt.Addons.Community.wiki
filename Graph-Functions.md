@@ -7,3 +7,5 @@ Place an On Enable into Once and set the function variable to the Delegate Value
 The first time a value is retrieved from this port, it is initialized, setting up the wrapper instance. Therefore we must do this in the graph. That's it.
 
 You will end up with variables that act like class functions.
+
+_THIS ENTRY IS UNDER CONSTRUCTION_
