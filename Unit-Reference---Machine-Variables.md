@@ -19,8 +19,8 @@ Get, Set, and Has variables are nearly identical to the Get Graph Variables, wit
 
 ![Get Set Has Machine Variable](https://user-images.githubusercontent.com/7036136/123703240-1f4c7180-d832-11eb-9a33-1861df3d1f89.png)
 
-## Is
+## Machine Is
 
-The `Is` Unit, allows you to test if a machine references asset matches the given type in the Is unit. Do this to check between multiple types, doing unique behaviour depending on it. 
+The `Machine Is` Unit, allows you to test if a machine references asset matches the given type in the Is unit. Do this to check between multiple types, doing unique behaviour depending on it. 
 
 ![Is Machine](https://user-images.githubusercontent.com/7036136/123703732-cc26ee80-d832-11eb-998f-6ae06c9dada1.png)
