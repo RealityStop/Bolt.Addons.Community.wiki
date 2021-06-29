@@ -6,3 +6,4 @@ To create a delegate from your compiled types, search for it by name using `"del
 
 ## Using a Delegate Unit
 
+_THIS ENTRY IS UNDER CONSTRUCTION_
