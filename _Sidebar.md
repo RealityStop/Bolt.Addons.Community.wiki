@@ -8,7 +8,7 @@
         * [Do Once](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Do-Once)
         * [Latch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Latch)
     * Time
-        * [Wait For Enumerator](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Wait-For-Enumerator)
+        * [Wait For Enumerator](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Yield)
     * Variables
         * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
         * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
