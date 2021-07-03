@@ -24,7 +24,7 @@
     * [Selection to Macro](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Selection-to-Macro)
     * [Compiler](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler)
     * [C# Preview](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23_Preview)
-* [Custom Unit CreatiGuide](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Custom-Unit-Creation-Guide)
+* [Custom Unit Creation Guide](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Custom-Unit-Creation-Guide)
     * [Storing Data](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Storing-Data)
     * [Basic Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Basic-Unit)
     * [Wait Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Wait-Units)
