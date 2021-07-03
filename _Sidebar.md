@@ -15,7 +15,7 @@
         * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
         * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
         * [Machine Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Machine-Variables)
-* C# Generation
+* [C# Generation](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23_Generation)
     * [Enums](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Enums)
     * [Classes](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Classes)
     * [Structs](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Structs)
