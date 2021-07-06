@@ -2,6 +2,9 @@
 * [Unit Reference](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference)
     * Control
         * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Delegates)     
+    * Editor
+    * Graphs
+        * [Machine Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Machine-Variables)
     * Logic
         * [Gate](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Gate)
         * [Polarity](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Polarity)
@@ -14,7 +17,6 @@
     * Variables
         * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
         * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
-        * [Machine Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Machine-Variables)
 * [C# Generation](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Generation)
     * [Enums](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Enums)
     * [Classes](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Classes)
