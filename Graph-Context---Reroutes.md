@@ -1,1 +1,1 @@
-UNDER CONSTRUCTION
+Reroutes are a simple node that does nothing but act as a pass-through of values or controls. These are meant to help organize your wires/edges from becoming a hard to read mess.
