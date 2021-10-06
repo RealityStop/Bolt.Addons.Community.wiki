@@ -3,6 +3,10 @@
     * Control
         * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Delegates)     
     * Editor
+        * [Windows](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Windows)  
+    * Events
+        * [Defined Events](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Defined-Events)
+        * [Return Events](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Return-Events)
     * Graphs
         * [Machine Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Machine-Variables)
     * Logic
