@@ -1,6 +1,6 @@
 # LogNode
 
-![UnitImage](Placeholder)
+<img width="725" height="462" alt="Screenshot 2025-09-30 163608" src="https://github.com/user-attachments/assets/84723d7c-ca24-4394-8d03-28b7103497fc" />
 
 The **Log** node allows you to output messages to the Unity Console.  
 It supports multiple arguments, which can be formatted into a string using the **format** input. You can also choose the type of log: normal, warning, or error.
