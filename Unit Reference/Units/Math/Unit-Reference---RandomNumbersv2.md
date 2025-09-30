@@ -1,6 +1,6 @@
 # Random Numbers
 
-![UnitImage](Placeholder)
+<img width="352" height="299" alt="Screenshot 2025-09-30 164327" src="https://github.com/user-attachments/assets/019c6273-58ee-40e7-bbf4-b0025f6a9f81" />
 
 Generates a list of random numbers from a specified range. Supports integer and float numbers, unique values, and optionally uses an AOT-compatible list.
 
