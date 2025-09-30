@@ -101,8 +101,10 @@
   > Variables
     > * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
     > * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
+    > * [Plus Equals](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---PlusEquals) 
     > * [ClearSavedVariables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ClearSavedVariables)  
-    > * [ResetSavedVariables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ResetSavedVariables) 
+    > * [ResetSavedVariables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ResetSavedVariables)
+
 ***
 
 * [C# Generation](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Generation)
