@@ -1,6 +1,6 @@
 # LinearFunctionOfRange
 
-![UnitImage](Placeholder)
+<img width="343" height="270" alt="Screenshot 2025-09-30 164136" src="https://github.com/user-attachments/assets/8c7b8bd7-b78e-4f8d-810d-7916812a5912" />
 
 Takes a given float input (minimum-maximum) and returns a 0-1 value that represents the position along the range (percent).
 
