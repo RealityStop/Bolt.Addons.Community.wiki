@@ -1,6 +1,6 @@
 # CreateArray
 
-![UnitImage](Placeholder)
+<img width="366" height="436" alt="image" src="https://github.com/user-attachments/assets/84f1c102-4d65-4747-a60c-d32f23afeaf8" />
 
 The **CreateArray** node generates a new multi-dimensional array at runtime.  
 You can specify the number of dimensions and the type of elements the array will hold.
