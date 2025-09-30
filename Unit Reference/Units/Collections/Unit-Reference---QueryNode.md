@@ -1,7 +1,6 @@
 # QueryNode
 
-![UnitImage](Placeholder)
-
+<img width="273" height="220" alt="Screenshot 2025-09-30 164302" src="https://github.com/user-attachments/assets/1efe3256-c46e-4fd6-9c4a-7d7db202ce8e" />
 The **QueryNode** provides LINQ-style operations on collections within a Bolt graph. It allows you to filter, select, count, sum, and order items in collections dynamically.
 
 **Input Ports**
