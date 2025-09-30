@@ -108,6 +108,6 @@
 
  - **Increment Variable**
  - **Decrement Variable**
- - **Plus Equals**
+ - **Plus Equals** (new in 1.1)
  - **ClearSavedVariables**
  - **ResetSavedVariables**
