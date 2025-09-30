@@ -1,6 +1,6 @@
 # ExponentialFunctionOfRange
 
-![UnitImage](Placeholder)
+<img width="352" height="279" alt="Screenshot 2025-09-30 164110" src="https://github.com/user-attachments/assets/3b0a09d7-924d-499a-84a9-8fff7a181ce8" />
 
 Takes a given float input (0-1) and scales it across the specified range.
 
