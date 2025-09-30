@@ -93,7 +93,8 @@
     * [Some Value](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SomeValue)
 
 * Time
-    * [Yield](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Yield)
+    * [Yield](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---YieldNode)
+    * [Enumerator](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---EnumeratorNode)
     * [Stopwatch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---StopwatchUnit)
 
 * Variables
