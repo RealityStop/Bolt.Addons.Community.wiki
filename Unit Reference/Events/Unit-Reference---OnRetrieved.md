@@ -1,6 +1,6 @@
 # OnRetrieved
 
-![UnitImage](Placeholder)
+<img width="310" height="271" alt="Screenshot 2025-09-30 141516" src="https://github.com/user-attachments/assets/ed47d910-36f2-4673-a898-72d99791998c" />
 
 Triggers when an object is retrieved from a specified object pool.
 
