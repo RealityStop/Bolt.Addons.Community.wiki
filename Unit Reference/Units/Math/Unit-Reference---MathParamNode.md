@@ -1,6 +1,6 @@
 # MathParamNode
 
-<img width="1030" height="418" alt="Screenshot 2025-09-30 163834" src="https://github.com/user-attachments/assets/a7e6162c-96e0-4425-b588-9056347f25e3" />
+<img width="567" height="231" alt="Screenshot 2025-09-30 163834" src="https://github.com/user-attachments/assets/a7e6162c-96e0-4425-b588-9056347f25e3" />
 
 The **Math Op** node performs arithmetic operations on multiple inputs.  
 It can operate on numeric inputs (float) or non-numeric objects using operator utilities.  
