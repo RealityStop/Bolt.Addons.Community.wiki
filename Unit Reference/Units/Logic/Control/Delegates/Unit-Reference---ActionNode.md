@@ -1,7 +1,6 @@
 # Create Action
 
 <img width="221" height="212" alt="Screenshot 2025-09-30 130318" src="https://github.com/user-attachments/assets/e751ed6f-1c9f-4a63-84da-ca7df8128ff8" />
-der)
 
 The Create Action creates and exposes an `IAction` delegate. It allows you to generate a callback that can be invoked elsewhere in your graph. When triggered, the delegate executes the connected control flow from the **invoke** port.  
 
