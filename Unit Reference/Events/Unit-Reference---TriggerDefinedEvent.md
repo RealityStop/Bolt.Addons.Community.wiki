@@ -1,6 +1,6 @@
 # TriggerDefinedEvent
 
-![UnitImage](Placeholder)
+<img width="288" height="194" alt="Screenshot 2025-09-30 141349" src="https://github.com/user-attachments/assets/d4249770-f467-4719-ad2d-27667e65207c" />
 
 Triggers an event to all Defined Events listening for a specific type on the target GameObject.
 
