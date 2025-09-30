@@ -1,6 +1,6 @@
 # NegativeValueNode
 
-![UnitImage](Placeholder)
+<img width="299" height="538" alt="Screenshot 2025-09-30 164010" src="https://github.com/user-attachments/assets/fc467fc5-5eab-4073-893e-1827f4bd12d5" />
 
 The **Negate** node outputs the negative of the input value.  
 It supports multiple data types, including floats, integers, Vector2, and Vector3.
