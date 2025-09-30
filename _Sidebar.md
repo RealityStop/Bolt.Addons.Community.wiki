@@ -14,7 +14,6 @@
         * [Polarity](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Polarity)
         * [Between](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Between)
         * [Edge Trigger](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Edge-Trigger)
-        * [Do Once](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Do-Once)
         * [Latch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Latch)
     * Time
         * [Yield](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Yield)
