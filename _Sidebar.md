@@ -69,6 +69,7 @@
     * [Random Element](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RandomElementNode)
     * [Random Numbers](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RandomNumbersv2)
     * [Multiline String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---MultilineStringNode)
+    * [Create Array](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CreateArray)
     * [SetArrayItem](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SetArrayItem)
     * [GetArrayItem](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GetArrayItem)
 
