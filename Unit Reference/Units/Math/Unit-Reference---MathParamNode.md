@@ -10,6 +10,7 @@ The operation type determines how the inputs are combined: add, subtract, multip
 
 * **OperationType** : The arithmetic operation to perform (`Add`, `Subtract`, `Multiply`, `Divide`).
 * **nonNumeric** : Determines whether the node should handle non-numeric inputs using operator utilities.
+* **argumentCount** : amount of inputs to use.
 
 **Input Ports**
 
