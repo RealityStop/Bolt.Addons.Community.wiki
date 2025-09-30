@@ -52,16 +52,16 @@
 * Math
     * [MathParamNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---MathParamNode)  
     * [NegativeValueNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---NegativeValueNode)
-    * [Decay](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decay)
+    * [Decay](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DecayFunction)
     * [DecayFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DecayFunctionOfRange)
-    * [Exponential](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Exponential)
+    * [Exponential](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ExponentialFunction)
     * [ExponentialFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ExponentialFunctionOfRange)
-    * [Linear](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Linear)
+    * [Linear](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LinearFunction)
     * [LinearFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LinearFunctionOfRange)
-    * [Logarithmic](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Logarithmic)
+    * [Logarithmic](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LogarithmicFunction)
     * [LogarithmicFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LogarithmicFunctionOfRange)
-    * [Reverse Linear](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReverseLinear)
-    * [Sigmoid](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Sigmoid)
+    * [Reverse Linear](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReverseLinearFunction)
+    * [Sigmoid](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunction)
     * [SigmoidFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunctionOfRange)
 
 * Collections
