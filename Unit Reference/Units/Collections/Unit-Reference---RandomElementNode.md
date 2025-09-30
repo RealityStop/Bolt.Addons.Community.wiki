@@ -1,6 +1,6 @@
 # RandomElementNode
 
-![UnitImage](Placeholder)
+<img width="288" height="223" alt="Screenshot 2025-09-30 164315" src="https://github.com/user-attachments/assets/fa1340c4-89f8-4204-ba7f-037fc443a5ae" />
 
 The **RandomElementNode** selects a random element from a collection or dictionary. It supports both lists and dictionaries, returning either a single random value or, for dictionaries, the corresponding key-value pair.
 

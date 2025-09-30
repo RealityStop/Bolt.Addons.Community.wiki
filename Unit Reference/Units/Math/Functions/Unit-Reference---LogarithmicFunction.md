@@ -1,6 +1,6 @@
 # LogarithmicFunction
 
-![UnitImage](Placeholder)
+<img width="246" height="249" alt="Screenshot 2025-09-30 164150" src="https://github.com/user-attachments/assets/53163e1b-4a29-40a5-89d6-6741b28ed7da" />
 
 Takes a given float input (0-1) and scales it across the specified range.
 

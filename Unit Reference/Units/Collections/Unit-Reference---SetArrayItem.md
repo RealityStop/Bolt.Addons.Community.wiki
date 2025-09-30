@@ -1,6 +1,6 @@
 # SetArrayItem
 
-![UnitImage](Placeholder)
+<img width="290" height="276" alt="Screenshot 2025-09-30 164358" src="https://github.com/user-attachments/assets/e4f38b0a-9f63-4dcd-8c05-bface2689031" />
 
 Sets an item in a multidimensional array at the specified indices.
 

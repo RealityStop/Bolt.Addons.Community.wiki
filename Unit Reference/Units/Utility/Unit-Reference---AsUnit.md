@@ -1,6 +1,6 @@
 # AsUnit
 
-![UnitImage](Placeholder)
+<img width="294" height="236" alt="Screenshot 2025-09-30 164438" src="https://github.com/user-attachments/assets/73180fa2-f48e-463e-8f93-938030400cf8" />
 
 The **As** node attempts to convert a given value into the specified type.  
 It is useful when you need to cast or transform values at runtime to ensure compatibility with other parts of your graph.  
