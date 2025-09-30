@@ -1,6 +1,6 @@
 # ElseIfUnit
 
-![UnitImage](Placeholder)
+<img width="279" height="430" alt="Screenshot 2025-09-30 130605" src="https://github.com/user-attachments/assets/5a40c7f5-5d8b-4b1d-aa08-c62a60f5ab0c" />
 
 The **Else If** node allows checking multiple conditions in sequence.  
 It executes the first branch whose condition evaluates to true. If none of the conditions are true, execution continues through the **Else** branch.
