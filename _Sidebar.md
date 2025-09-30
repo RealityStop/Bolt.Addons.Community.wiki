@@ -1,6 +1,6 @@
 [Overview](https://github.com/RealityStop/Bolt.Addons.Community/wiki)
 
-> [Units Reference](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference)
+> [Units](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference)
 > > Events
 > > * [DefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DefinedEventNode)  
 > > * [TriggerDefinedEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerDefinedEvent)  
