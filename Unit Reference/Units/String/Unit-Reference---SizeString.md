@@ -1,6 +1,6 @@
 # SizeString
 
-<img width="298" height="211" alt="Screenshot 2025-09-30 164638" src="https://github.com/user-attachments/assets/81e617db-f3b7-413b-aeaf-e2f7bcc00703" />
+<img width="227" height="184" alt="image" src="https://github.com/user-attachments/assets/5a7833b1-047c-4569-ac57-e1a9e127888e" />
 
 Wraps a string with Unity Rich Text size tags to change its display size.
 
