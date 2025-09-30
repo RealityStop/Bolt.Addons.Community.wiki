@@ -13,7 +13,7 @@ The operation type determines how the inputs are combined: add, subtract, multip
 
 **Input Ports**
 
-* **Arg_0 ... Arg_N** : The inputs to the node. The number of inputs is defined by the node’s **argumentCount** property.
+* **arguments** : The inputs to the node. The number of inputs is defined by the node’s **argumentCount** property.
 
 **Output Ports**
 
