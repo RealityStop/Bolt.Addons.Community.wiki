@@ -1,6 +1,6 @@
 # GetArrayItem
 
-![UnitImage](Placeholder)
+<img width="371" height="442" alt="Screenshot 2025-09-30 164415" src="https://github.com/user-attachments/assets/67c71c5b-9c85-4465-9feb-b998804a3423" />
 
 The **GetArrayItem** node retrieves a value from a multidimensional array based on the specified indices for each dimension.
 
