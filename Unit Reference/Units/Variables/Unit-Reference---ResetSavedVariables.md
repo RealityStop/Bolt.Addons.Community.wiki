@@ -7,6 +7,7 @@ Resets the specified saved variables to their default state.
 **Input Ports**
 
 * **Reset** : Trigger input that initiates the reset of the saved variables.
+* **keys** : The keys of the saved variables to reset.
 
 **Output Ports**
 
