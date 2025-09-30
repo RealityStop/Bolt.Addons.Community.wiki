@@ -18,7 +18,7 @@ Get and Set variables are nearly identical to the Get and Set Graph Variables, w
 * The dropdown of names is filtered by the script machine variable declaration.
 * There is no Has Unit. A declaration is treated as a class, therefore the definition is constant graph side, until you make a change to the graph itself.
 
-![Get Set Machine Variable](https://user-images.githubusercontent.com/7036136/123703240-1f4c7180-d832-11eb-9a33-1861df3d1f89.png)
+<img width="622" height="415" alt="Screenshot 2025-09-30 143021" src="https://github.com/user-attachments/assets/c90d3185-9768-46df-b735-e3dab2b3e9ec" />
 
 ## Machine Is
 
