@@ -1,5 +1,7 @@
 Here you will find a quick cheat sheet of all shortcuts added with the Community Addons.
 
+# Graph Shortcuts
+
 ### Normal
 * Create Comment - **[** Ctrl + "/" + "/" **]**
 * Cycle through Graph Elements - **[** Ctrl + Tab **]**
