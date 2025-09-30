@@ -1,6 +1,6 @@
 # If (Next)
 
-![UnitImage](Placeholder)
+<img width="252" height="213" alt="Screenshot 2025-09-30 130543" src="https://github.com/user-attachments/assets/75b97479-bb13-42ac-9275-4e9f5b341f45" />
 
 The **If (Next)** node evaluates a Boolean condition and branches control flow accordingly.  
 If the condition is `true`, execution continues through the **True** output;  
