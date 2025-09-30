@@ -1,6 +1,6 @@
 # Logic Params
 
-<img width="540" height="233" alt="Logic Params" src="https://github.com/user-attachments/assets/3f660f71-3b54-4679-8059-9dc5118c3df9" />
+<img width="648" height="279" alt="Logic Params" src="https://github.com/user-attachments/assets/3f660f71-3b54-4679-8059-9dc5118c3df9" />
 
 The **LogicParams** node performs a logical or comparison operation over multiple inputs.  
 The type of operation is determined by the **Condition** property (`BranchingType`), which can be:
