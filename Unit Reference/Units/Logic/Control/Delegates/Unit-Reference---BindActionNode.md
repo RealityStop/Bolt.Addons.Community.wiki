@@ -1,5 +1,6 @@
 # Bind Action
-![UnitImage](Placeholder)
+
+<img width="210" height="192" alt="Screenshot 2025-09-30 130247" src="https://github.com/user-attachments/assets/f7ae7f0b-614a-466c-b90c-08f69cd56de8" />
 
 The Bind Action binds one `IAction` delegate to another, allowing you to chain or redirect delegate calls. When executed, it assigns delegate **b** to delegate **a**, so that invoking **a** will call **b**.  
 
