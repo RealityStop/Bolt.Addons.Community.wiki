@@ -33,7 +33,8 @@
     * [FlowToCoroutine](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---FlowToCoroutine)  
     * [CoroutineToFlow](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CoroutineToFlow)  
     * [WaitForPress](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---WaitForManualPress)  
-    * [Using](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Using)  
+    * [Using](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Using)
+    * [Flow Reroute](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---FlowReroute) 
     * [Value Reroute](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ValueReroute) 
 
 * Graphs
