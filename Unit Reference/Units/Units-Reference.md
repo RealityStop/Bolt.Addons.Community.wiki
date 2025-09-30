@@ -34,8 +34,8 @@
  - **CoroutineToFlow**
  - **WaitForPress**
  - **Using**
- - **Flow Reroute**
- - **Value Reroute**
+ - **Flow Reroute** (new in 3.0)
+ - **Value Reroute** (new in 3.0)
 
 ### Bolt.Addons.Community.Graphs
 
@@ -74,14 +74,14 @@
  - **Random Element**
  - **Random Numbers**
  - **Multiline String**
- - **Create Array**
- - **SetArrayItem**
- - **GetArrayItem**
+ - **Create Array** (new in 3.0)
+ - **SetArrayItem** (new in 3.0)
+ - **GetArrayItem** (new in 3.0)
 
 ### Bolt.Addons.Community.Utility
 
  - **As Unit**
- - **Convert Node**
+ - **Convert Node** (new in 3.0)
  - **Bold String**
  - **Italic String**
  - **Strikethrough String**
