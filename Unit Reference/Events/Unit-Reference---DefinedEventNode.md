@@ -1,8 +1,6 @@
 # DefinedEventNode
 
-![UnitImage](Placeholder)
-
-(Previously named **DefinedEvent**)
+<img width="252" height="204" alt="Screenshot 2025-09-30 141338" src="https://github.com/user-attachments/assets/c49d922f-0e14-4b53-a68e-45fa9f68db20" />
 
 Listens for an event by type, rather than by name. In other respects, it acts similar to the built-in Custom Unit.
 
