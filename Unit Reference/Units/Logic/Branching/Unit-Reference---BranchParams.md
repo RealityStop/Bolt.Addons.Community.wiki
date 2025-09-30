@@ -1,6 +1,6 @@
 # BranchParams
 
-![UnitImage](Placeholder)
+<img width="721" height="543" alt="image" src="https://github.com/user-attachments/assets/ab140a6c-c3d3-461d-8ac3-8f939c2b7abd" />
 
 The **Branch (Params)** node evaluates multiple input conditions based on the selected branching type (And, Or, GreaterThan, LessThan, Equal).  
 It directs the control flow to different outputs depending on whether the evaluation is true or false.  
