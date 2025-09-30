@@ -82,6 +82,7 @@
     * [Underline String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---UnderlineString)
     * [Reverse String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReverseStringNode)
     * [Size String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SizeString)
+    * [Color String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ColorString)
     * [String Builder](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---StringBuilderUnit)
 
 * Documentation
