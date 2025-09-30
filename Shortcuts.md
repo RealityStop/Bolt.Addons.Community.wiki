@@ -1,4 +1,7 @@
 Here you will find a quick cheat sheet of all shortcuts added with the Community Addons.
+# Addon Shortcuts
+
+* Open NodeFinder Alt + F.
 
 # Graph Shortcuts
 
