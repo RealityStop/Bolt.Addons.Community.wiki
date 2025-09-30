@@ -1,6 +1,6 @@
 # Using
 
-![UnitImage](Placeholder)
+<img width="211" height="218" alt="Screenshot 2025-09-30 130706" src="https://github.com/user-attachments/assets/170e2cd0-937a-46ca-af38-76508633982b" />
 
 Executes a `using` block for an `IDisposable` object, ensuring proper disposal after execution.
 
