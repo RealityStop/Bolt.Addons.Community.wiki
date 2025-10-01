@@ -188,4 +188,8 @@ private IEnumerator WriteText(Flow flow)
 
 ## Lets Test It!
 
-We are all set. Last thing to do is set it up in the graph. We will debug the text to make sure it is working properly. Don't forget, in 1.4 your start event should be checkmarked 'Coroutine' in the graph inspector.
+We are all set. Last thing to do is set it up in the graph. We will debug the text to make sure it is working properly. Don't forget, in 1.4 your start event should be checkmarked 'Coroutine' in the graph inspector. Here is what your unit should look like:
+
+https://github.com/user-attachments/assets/1397632a-ce96-4328-a14c-3a24f643ebb9
+
+![Result](https://i.imgur.com/9I9cCRN.png)
