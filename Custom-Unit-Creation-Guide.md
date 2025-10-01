@@ -8,7 +8,7 @@ Each section focuses on a specific type of unit or concept, giving you practical
 ## Guide Sections
 
 - [**Storing Data**](Storing-Data)  
-  Learn how to create units that hold and manage values, similar to variables, for use in graphs.  
+  Learn how to create units that hold and manage values.  
 
 - [**Basic Units**](Basic-Unit)  
   Covers the foundation of unit creation, including input/output ports and simple logic.  
