@@ -21,7 +21,7 @@ For arguments you can create them in the inspector then in the Graph open the fu
 
 <img width="737" height="159" alt="image" src="https://github.com/user-attachments/assets/c114ec08-ea8c-4d44-b79e-448c246ebcc6" />
 
-Now you can select your argument or select the empty argument to manually assign your argument using the name.
+Now you can select your argument or select the empty argument to manually assign your argument using the name. You can connected it to the port where you want the argument to be used.
 
 <img width="221" height="155" alt="image" src="https://github.com/user-attachments/assets/48d4755b-404e-4364-8b74-5fea275c28f3" />
 
