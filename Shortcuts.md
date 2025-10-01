@@ -1,7 +1,11 @@
 Here you will find a quick cheat sheet of all shortcuts added with the Community Addons.
+
 # Addon Shortcuts
 
-* Open NodeFinder Alt + F.
+* Open NodeFinder **[** Alt + F **]**.
+* Toggle Reference Picker **[** Alt + R **]** (Requires a EditorWindowView to be open and focused)
+* Compile All Assets **[** Ctrl + Alt + A **]**
+* Compile Selected Assets **[** Ctrl + Alt + S **]**
 
 # Graph Shortcuts
 
