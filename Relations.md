@@ -51,9 +51,13 @@ protected override void Definition()
 }
 ```
 
-![Requirement Missing](https://lifeandstylemedia.com/images/manuals/bolt/tutorials/customunits/requirement_missing.png)
+This is without the requirement
 
-![Requirement Relations](https://lifeandstylemedia.com/images/manuals/bolt/tutorials/customunits/requirement_relations.png)
+<img width="227" height="206" alt="image" src="https://github.com/user-attachments/assets/19b61f25-0773-4154-9338-9bc7f265c8ce" />
+
+When a Unit has uses Requirement and the port does not have a **DefaultValue** or **Connection** it will give you a warning that the port requires a value.
+
+<img width="225" height="187" alt="image" src="https://github.com/user-attachments/assets/617129b8-18c2-4246-a6ad-df8532288502" />
 
 ## Succession
 
@@ -81,7 +85,14 @@ protected override void Definition()
 }
 ```
 
-![Succession Relations](https://lifeandstylemedia.com/images/manuals/bolt/tutorials/customunits/succession_relations.png)
+This is the unit without **Succession**
+
+<img width="944" height="383" alt="image" src="https://github.com/user-attachments/assets/5d3a6549-60d2-4934-af86-e13fc0d22296" />
+
+This is the unit with **Succession**
+
+<img width="951" height="385" alt="image" src="https://github.com/user-attachments/assets/2a535949-b385-4ca7-ad61-389f2033c207" />
+
 
 ## Assignment
 
@@ -89,4 +100,12 @@ Assignment is the last type of error handling for our units. This states one sim
 
 `Assignment(start, current);`
 
-![Assignment](https://lifeandstylemedia.com/images/manuals/bolt/tutorials/customunits/assignment.png)
+This is is the Unit without **Assignment**
+
+<img width="495" height="397" alt="image" src="https://github.com/user-attachments/assets/7cf19f2d-3408-4025-b5d9-7b612111e4e3" />
+
+This is the Unit with **Assignment**
+
+<img width="480" height="365" alt="image" src="https://github.com/user-attachments/assets/31cc8fc8-e488-498d-ae51-54b705d576e3" />
+
+If trying to use the port Without connecting the ControlInput that assigns the value you will get a warning.
