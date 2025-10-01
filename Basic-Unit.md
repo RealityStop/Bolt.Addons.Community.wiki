@@ -15,9 +15,8 @@ In order for the unit to be generated and found, we need to add at least one fie
 
 You'll use a ControlInput and ControlOutput for the flow lines, and ValueInput and ValueOutput for data. The ports need to be public, and should not be serialized. They are redefined each time the unit is reserialized. Therefore you should use the Ludiq Attribute, DoNotSerialize. For this unit, we will need an enter, an exit, 2 string inputs, 1 output, and a private string variable to store the value. With all that said, the code should look like this if you have done it correctly:
 
-```
-using Ludiq;
-using Bolt;
+```csharp
+using Unity.VisualScripting;
 
 public class BasicUnit : Unit
 {
@@ -46,7 +45,7 @@ public class BasicUnit : Unit
 ```
 
 Now you should generate the unit for the first time by clicking on the menu item:
-**Tools > Bolt > Build Unit Options**.
+**`Edit > Project Settings > VisualScripting > Regenerate Units`**.
 
 _(DO NOT add custom units into the Unit Options Wizard. It is handled automatically, by reflection. All that will do is add code to the Codebase category. That is probably not what you want.)_
 
@@ -64,9 +63,8 @@ To assign a Control input, we must give it a string key, and a Func that sends t
 
 An exit port is the simplest of all, its just a string key. This is how your code should look now:
 
-```
-using Ludiq;
-using Bolt;
+```csharp
+using Unity.VisualScripting;
 
 public class BasicUnit : Unit
 {
@@ -104,9 +102,8 @@ Now save it, and your Unit should look like this:
 
 Values are the only other port types to learn about. Thankfully, this is also very simple. We will move on to more complex logic in the future, but for now keep it easy to follow and learn. A value requires a type, via a generic, or a type value. Type values are handy if you want to actually change the type of the port on the fly based on changes on the unit. These are going to be of the type string. There is also the ability to add a default value, which we will do. That would be the 2nd parameter.
 
-```
-using Ludiq;
-using Bolt;
+```csharp
+using Unity.VisualScripting;
 
 public class BasicUnit : Unit
 {
@@ -150,9 +147,8 @@ Now that we got this far, our ports are layed out. We just need to combine the t
 
 In order for us to retrieve the values from A and B, you need to get it from the Flow using GetValue. Thankfully, our method will make sure we have a flow to use from what has entered into it, right there in the lambdas input. Also, in order for us to retrieve a value from the output, lets assign a lambda expression to the result port, and return 'resultValue'. That would be the field that is set on enter.
 
-```
-using Ludiq;
-using Bolt;
+```csharp
+using Unity.VisualScripting;
 
 public class BasicUnit : Unit
 {
