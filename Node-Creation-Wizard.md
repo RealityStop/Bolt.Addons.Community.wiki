@@ -5,7 +5,7 @@ It lets you define ports, types, and logic structure, and then generates a C# sc
 
 ---
 
-## 📂 Opening the Wizard
+## Opening the Wizard
 You can open the wizard from the Unity menu:
 
 `Window → Community Addons → Node Creation Wizard`
@@ -14,7 +14,7 @@ This opens a dockable editor window.
 
 ---
 
-## ⚙️ Main Options
+## Main Options
 
 - **File Name**  
   The name of the generated C# script and the class. Spaces will be removed automatically.  
@@ -30,7 +30,7 @@ This opens a dockable editor window.
 
 ---
 
-## 🎛️ Ports
+## Ports
 
 The wizard lets you add and configure **Control** and **Value** ports.
 
@@ -61,7 +61,7 @@ The wizard lets you add and configure **Control** and **Value** ports.
 
 ---
 
-## 📝 Generating the Node
+## Generating the Node
 
 When you’re ready, click **Create**.  
 
@@ -75,7 +75,7 @@ When you’re ready, click **Create**.
 
 ---
 
-## 🔧 Example Workflow
+## Example Workflow
 
 1. Open **Node Creation Wizard**.  
 2. Set **File Name** to `MyCustomNode`.  
