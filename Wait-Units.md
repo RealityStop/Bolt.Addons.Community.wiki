@@ -169,6 +169,7 @@ private IEnumerator WriteText(Flow flow)
     var _delay = flow.GetValue<float>(delay);
     var count = 1;
 
+    yield return exit;
 
     while (storedText.Length < startingText.Length)
     {
