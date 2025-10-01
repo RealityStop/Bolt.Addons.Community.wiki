@@ -26,9 +26,8 @@ To start, we will setup our variables just like last time. What will we need?
 We won't go over the basics here, so we assume you understand how that can be setup. You should have the following:
 
 ```
-using Bolt;
-using Ludiq;
-using UnityEngine;
+using System.Collections;
+using Unity.VisualScripting;
 
 public class TypeWriterUnit : Unit
 {
@@ -81,9 +80,8 @@ Instead it becomes:
 Which the IEnumerator is necessary for all Unity Coroutines.
 
 ```
-using Bolt;
-using Ludiq;
-using UnityEngine;
+using System.Collections;
+using Unity.VisualScripting;
 
 public class TypeWriterUnit : Unit
 {
