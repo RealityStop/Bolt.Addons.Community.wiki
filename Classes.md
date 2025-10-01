@@ -3,11 +3,11 @@
 The **ClassAsset** lets you design fully configurable C# classes directly inside Unity using Visual Scripting.  
 You can define fields, properties, methods, constructors, inheritance, and interfaces — without writing C# by hand.  
 
-⚠️ **Important**: You’ll need a basic understanding of C# concepts like methods, fields, and properties.
+**Important**: You’ll need a basic understanding of C# concepts like methods, fields, and properties.
 
 ---
 
-## ✨ Features
+## Features
 - Inherit from existing types.  
 - Define **fields** and **properties** with optional FlowGraphs for custom getters/setters.  
 - Add **methods** with parameters, return types, and FlowGraph logic.  
@@ -18,7 +18,7 @@ You can define fields, properties, methods, constructors, inheritance, and inter
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Create a ClassAsset
 In the Project window:  
