@@ -4,4 +4,4 @@ Select a set of units you want to make into another unit, and simply click `To M
 
 ![Selection To Macro](https://user-images.githubusercontent.com/7036136/123704518-b49c3580-d833-11eb-80aa-dbf584c8b5f0.gif)
 
-![Selection To Macro](https://github.com/user-attachments/assets/259930a1-6b0d-4ca9-9d21-2adc1bcfca45)
+![Selection To Macro](https://github.com/user-attachments/assets/ff0f28e5-7c2d-4a51-b19d-830454975550)
