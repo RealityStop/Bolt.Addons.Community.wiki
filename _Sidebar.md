@@ -124,7 +124,7 @@
 > > [Utilities](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Utilities)
 > > * [Selection to Macro](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Selection-to-Macro)
 > > * [Compiler](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler)
-> > * [Graph Snippets](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Graph Snippets)
+> > * [Graph Snippets](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Graph-Snippets)
 >
 > ***
 >
