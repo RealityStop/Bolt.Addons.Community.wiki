@@ -118,6 +118,7 @@
 > ***
 >
 > > [Editor Windows](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Editor-Windows)
+> > * [Node Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Node-Creation-Wizard)
 >
 > ***
 >
