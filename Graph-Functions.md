@@ -6,6 +6,8 @@ Place an On Enable into Once and set the function variable to the Delegate Value
 
 <img width="639" height="437" alt="image" src="https://github.com/user-attachments/assets/dbfb5055-704f-461c-ba55-336836d5876d" />
 
+<img width="331" height="157" alt="image" src="https://github.com/user-attachments/assets/563b39d8-5d27-41d1-8565-ae5033c28d03" />
+
 The first time a value is retrieved from this port, it is initialized, setting up the wrapper instance. Therefore we must do this in the graph. That's it.
 
 You will end up with variables that act like class functions.
