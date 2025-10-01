@@ -25,7 +25,7 @@ To start, we will setup our variables just like last time. What will we need?
 
 We won't go over the basics here, so we assume you understand how that can be setup. You should have the following:
 
-```
+```csharp
 using System.Collections;
 using Unity.VisualScripting;
 
@@ -79,7 +79,7 @@ Instead it becomes:
 
 Which the IEnumerator is necessary for all Unity Coroutines.
 
-```
+```csharp
 using System.Collections;
 using Unity.VisualScripting;
 
@@ -135,7 +135,7 @@ Now that we are setup, lets generate the unit. This is what you should have:
 
 This is the last step and you are on your way. We must create the behaviour for the routine to occur. First we should cache our input values when we first enter the unit. So lets get and set our startingText, time, and count. The count will be used to determine what the current length of the string is. A string is also an array of characters, therefore we will use it to iterate over the characters, by using the current count and counting up.
 
-```
+```csharp
 private IEnumerator WriteText(Flow flow)
 {
     var startingText = flow.GetValue<string>(text);
@@ -146,7 +146,7 @@ private IEnumerator WriteText(Flow flow)
 
 Next, we know we will need to exit immediately before we ever start looping. A flow itself, is yieldable as an enumerator, so yield the exit port in order to keep the output as a coroutine itself, allowing nestable routines.
 
-```
+```csharp
 private IEnumerator WriteText(Flow flow)
 {
     var startingText = flow.GetValue<string>(text);
@@ -162,7 +162,7 @@ Each loop count, we will assign the storedText class variable using SubString. T
 
 After that we want to yield our output 'typed' port, wait X amount of seconds, then add another count, and repeat. All this will occur until the storedText is equal or greater then the length of the startingText value. Afterward, we will yield the complete port, and then we are done coding!
 
-```
+```csharp
 private IEnumerator WriteText(Flow flow)
 {
     var startingText = flow.GetValue<string>(text);
