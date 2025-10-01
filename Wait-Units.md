@@ -129,7 +129,7 @@ public class TypeWriterUnit : Unit
 
 Now that we are setup, lets generate the unit. This is what you should have:
 
-![Initial Unit](https://lifeandstylemedia.com/images/manuals/bolt/tutorials/customunits/typewriter_initial.png)
+<img width="334" height="253" alt="image" src="https://github.com/user-attachments/assets/16742135-414e-4cde-bb56-eff1a3140ed7" />
 
 ## Making the Coroutine
 
@@ -187,6 +187,4 @@ private IEnumerator WriteText(Flow flow)
 
 ## Lets Test It!
 
-We are all set. Last thing to do is set it up in the graph. We will debug the text to make sure it is working properly. Don't forget, in 1.4 your start event should be checkmarked 'Coroutine' in the graph inspector. Here is what your final result should look like:
-
-![Final](https://lifeandstylemedia.com/images/manuals/bolt/tutorials/customunits/typewriter_final.gif)
+We are all set. Last thing to do is set it up in the graph. We will debug the text to make sure it is working properly. Don't forget, in 1.4 your start event should be checkmarked 'Coroutine' in the graph inspector.
