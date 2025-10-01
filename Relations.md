@@ -8,7 +8,7 @@ Input and Events, these are your typical control roots. It is not a limit though
 
 You have two options. Override the property itself (both its getter and or setter), or set it with or without some logic in Definition.
 
-```
+```csharp
 public override bool isControlRoot => true;
 
 protected override void Definition()
@@ -35,7 +35,7 @@ For instance, with our Type Writer, we require both text and the delay to be ass
 
 This would be done like this:
 
-```
+```csharp
 protected override void Definition()
 {
     start = ControlInputCoroutine("start", WriteText);
@@ -61,7 +61,7 @@ Succession, deals with the success of flow entry to output. It says, that the sp
 
 We know that all output Control ports cannot happen until the start port is entered. This will be our succession. Take a look:
 
-```
+```csharp
 protected override void Definition()
 {
     start = ControlInputCoroutine("start", WriteText);
