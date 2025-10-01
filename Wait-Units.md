@@ -176,7 +176,7 @@ private IEnumerator WriteText(Flow flow)
 
         yield return typed;
 
-        yield return new WaitForSeconds(time);
+        yield return new WaitForSeconds(_delay);
 
         count++;
     }
