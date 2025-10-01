@@ -24,5 +24,5 @@ Here you will find a quick cheat sheet of all shortcuts added with the Community
 
 ### Requires Creating Connection
 * Add Graph Snippet - **[** Tab **]**  
-  *(In Fuzzy Finder – Snippet Layout: [Name], [Parameters separated by ,])*
+  *(In Fuzzy Finder – Snippet Layout: [Name], [Parameters separated by (,)])*
 * Create Reroute - **[** Spacebar **]**
