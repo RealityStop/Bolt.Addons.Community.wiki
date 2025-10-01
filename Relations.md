@@ -100,11 +100,11 @@ Assignment is the last type of error handling for our units. This states one sim
 
 `Assignment(start, current);`
 
-This is is the Unit without **Assignment**
+This is the unit without **Assignment**
 
 <img width="495" height="397" alt="image" src="https://github.com/user-attachments/assets/7cf19f2d-3408-4025-b5d9-7b612111e4e3" />
 
-This is the Unit with **Assignment**
+This is the unit with **Assignment**
 
 <img width="480" height="365" alt="image" src="https://github.com/user-attachments/assets/31cc8fc8-e488-498d-ae51-54b705d576e3" />
 
