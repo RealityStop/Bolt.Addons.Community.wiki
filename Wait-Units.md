@@ -114,7 +114,7 @@ public class TypeWriterUnit : Unit
     {
         start = ControlInputCoroutine("start", WriteText);
         text = ValueInput<string>("text", string.Empty);
-        delay = ValueInput<string>("delay", 0.2f);
+        delay = ValueInput<float>("delay", 0.2f);
         current = ValueOutput<string>("current", (flow) => { return storedText; });
         typed = ControlOutput("typed");
         complete = ControlOutput("complete");
