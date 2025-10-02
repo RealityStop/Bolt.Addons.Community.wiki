@@ -19,6 +19,7 @@
 > > * [Classes](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Classes)
 > > * [Structs](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Structs)
 > > * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegates)
+> > * [Compiler](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler)
 >
 > ***
 >
@@ -30,7 +31,6 @@
 >
 > > [Utilities](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Utilities)
 > > * [Selection to Macro](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Selection-to-Macro)
-> > * [Compiler](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler)
 > > * [Graph Snippets](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Graph-Snippets)
 >
 > ***
