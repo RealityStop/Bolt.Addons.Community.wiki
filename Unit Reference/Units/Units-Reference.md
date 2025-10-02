@@ -1,114 +1,106 @@
-### Bolt.Addons.Community.Events
-
- - **DefinedEventNode**
- - **TriggerDefinedEvent**
- - **GlobalDefinedEventNode**
- - **TriggerGlobalDefinedEvent**
- - **ReturnEvent**
- - **EventReturn**
- - **TriggerReturnEvent**
- - **OnRetrieved**
- - **OnReturned**
- - **TriggerAssetCustomEvent**
- - **ChannelEvent**
- - **TriggerChannelEvent**
- - **ResetGraphListener**
- - **ManualEvent**
- - **OnUnityEvent**
-
-### Bolt.Addons.Community.Control
-
- - **Delegates**
- - **Invoke Action**
- - **Invoke Func**
- - **Create Action**
- - **Create Func**
- - **Bind Action**
- - **Bind Func**
- - **Unbind Action**
- - **Unbind Func**
- - **If (Next)**
- - **Else if**
- - **Branch Params**
- - **FlowToCoroutine**
- - **CoroutineToFlow**
- - **WaitForPress**
- - **Using**
- - **Flow Reroute** (new in 3.0)
- - **Value Reroute** (new in 3.0)
-
-### Bolt.Addons.Community.Graphs
-
- - **Machine Variables**
-
-### Bolt.Addons.Community.Logic
-
- - **Logic Params**
- - **Log Node**
- - **Toggle Bool**
- - **Gate**
- - **Polarity**
- - **Between**
- - **Edge Trigger**
- - **Latch**
-
-### Bolt.Addons.Community.Math
-
- - **MathParamNode**
- - **NegativeValueNode**
- - **Decay**
- - **DecayFunctionOfRange**
- - **Exponential**
- - **ExponentialFunctionOfRange**
- - **Linear**
- - **LinearFunctionOfRange**
- - **Logarithmic**
- - **LogarithmicFunctionOfRange**
- - **Reverse Linear**
- - **Sigmoid**
- - **SigmoidFunctionOfRange**
-
-### Bolt.Addons.Community.Collections
-
- - **Query Node**
- - **Random Element**
- - **Random Numbers**
- - **Multiline String**
- - **Create Array** (new in 3.0)
- - **SetArrayItem** (new in 3.0)
- - **GetArrayItem** (new in 3.0)
-
-### Bolt.Addons.Community.Utility
-
- - **As Unit**
- - **Convert Node** (new in 3.0)
- - **Bold String**
- - **Italic String**
- - **Strikethrough String**
- - **Underline String**
- - **Reverse String**
- - **Size String**
- - **Color String**
- - **String Builder**
-
-### Bolt.Addons.Community.Documentation
-
- - **Comment**
- - **Arrow**
- - **Todo**
- - **Stuff Happens**
- - **Some Value**
-
-### Bolt.Addons.Community.Time
-
- - **Yield**
- - **Enumerator**
- - **Stopwatch**
-
-### Bolt.Addons.Community.Variables
-
- - **Increment Variable**
- - **Decrement Variable**
- - **Plus Equals** (new in 1.1)
- - **ClearSavedVariables**
- - **ResetSavedVariables**
+> # Events
+> > * [DefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DefinedEventNode)  
+> > * [TriggerDefinedEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerDefinedEvent)  
+> > * [GlobalDefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GlobalDefinedEventNode)  
+> > * [TriggerGlobalDefinedEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerGlobalDefinedEvent)  
+> > * [ReturnEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReturnEvent)  
+> > * [EventReturn](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---EventReturn)  
+> > * [TriggerReturnEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerReturnEvent)  
+> > * [OnRetrieved](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---OnRetrieved)  
+> > * [OnReturned](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---OnReturned)  
+> > * [TriggerAssetCustomEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerAssetCustomEvent)  
+> > * [ChannelEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ChannelEvent)  
+> > * [TriggerChannelEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerChannelEvent)  
+> > * [ResetGraphListener](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ResetGraphListener)  
+> > * [ManualEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ManualEvent)  
+> > * [OnUnityEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---OnUnityEvent)
+>
+> # Control
+> > * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Delegates)
+> > * [Invoke Action](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ActionInvokeNode)  
+> > * [Invoke Func](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---FuncInvokeNode)  
+> > * [Create Action](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ActionNode)  
+> > * [Create Func](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---FuncNode)  
+> > * [Bind Action](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---BindActionNode)  
+> > * [Bind Func](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---BindFuncNode)  
+> > * [Unbind Action](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---UnbindActionNode)  
+> > * [Unbind Func](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---UnbindFuncNode)  
+> > * [If (Next)](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---BetterIf)  
+> > * [Else if](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ElseIfUnit)
+> > * [Branch Params](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---BranchParams)
+> > * [FlowToCoroutine](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---FlowToCoroutine)  
+> > * [CoroutineToFlow](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CoroutineToFlow)  
+> > * [WaitForPress](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---WaitForManualPress)  
+> > * [Using](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Using)
+> > * [Flow Reroute](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---FlowReroute) 
+> > * [Value Reroute](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ValueReroute) 
+> 
+> # Graphs
+> > * [Machine Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Machine-Variables)
+>
+> # Logic
+> > * [Logic Params](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LogicParams)  
+> > * [Log Node](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LogNode)  
+> > * [Toggle Bool](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ToggleBool)  
+> > * [Gate](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Gate)
+> > * [Polarity](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Polarity)
+> > * [Between](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Between)
+> > * [Edge Trigger](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Edge-Trigger)
+> > * [Latch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Latch)
+>
+> # Math
+> > * [MathParamNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---MathParamNode)  
+> > * [NegativeValueNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---NegativeValueNode)
+> > * [Decay](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DecayFunction)
+> > * [DecayFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DecayFunctionOfRange)
+> > * [Exponential](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ExponentialFunction)
+> > * [ExponentialFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ExponentialFunctionOfRange)
+> > * [Linear](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LinearFunction)
+> > * [LinearFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LinearFunctionOfRange)
+> > * [Logarithmic](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LogarithmicFunction)
+> > * [LogarithmicFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LogarithmicFunctionOfRange)
+> > * [Reverse Linear](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReverseLinearFunction)
+> > * [Sigmoid](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunction)
+> > * [SigmoidFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunctionOfRange)
+>
+> # Collections
+> > * [Query Node](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---QueryNode)
+> > * [Random Element](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RandomElementNode)
+> > * [Random Numbers](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RandomNumbersv2)
+> > * [Multiline String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---MultilineStringNode)
+> > * [Create Array](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CreateArray)
+> > * [SetArrayItem](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SetArrayItem)
+> > * [GetArrayItem](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GetArrayItem)
+>
+> # Utility
+> > * [As Unit](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---AsUnit)
+> > * [Convert Node](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ConvertNode)
+> > * [Bold String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---BoldString)
+> > * [Italic String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ItalicString)
+> > * [Strikethrough String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---StrikethroughString)
+> > * [Underline String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---UnderlineString)
+> > * [Reverse String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReverseStringNode)
+> > * [Size String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SizeString)
+> > * [Color String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ColorString)
+> > * [String Builder](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---StringBuilderUnit)
+>
+> # Documentation
+> > * [Comment](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CommentNode)
+> > * [Arrow](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Arrow)
+> > * [Todo](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Todo)
+> > * [Stuff Happens](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---StuffHappens)
+> > * [Some Value](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SomeValue)
+>
+> # Time
+> > * [Yield](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---YieldNode)
+> > * [Enumerator](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---EnumeratorNode)
+> > * [Stopwatch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---StopwatchUnit)
+>
+> # Variables
+> > * [Increment Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Increment-Variable)
+> > * [Decrement Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Decrement-Variable)
+> > * [Plus Equals](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---PlusEquals) 
+> > * [ClearSavedVariables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ClearSavedVariables)  
+> > * [ResetSavedVariables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ResetSavedVariables)
+>
+> ***
