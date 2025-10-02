@@ -20,7 +20,7 @@ In the Project Window, right click and select `Visual Scripting > Community > De
 
 If a type has generic parameters, you will be required to fill out each parameter or if you do not the Delegate will Compile with errors.
 
-![Delegate With Constraint](https://user-images.githubusercontent.com/7036136/123659935-2eff9200-d801-11eb-9698-2a5d599938e8.png)
+<img width="475" height="323" alt="image" src="https://github.com/user-attachments/assets/531dcac6-17b9-4908-94b6-9ff65d132a8e" />
 
 ## Compile
 
