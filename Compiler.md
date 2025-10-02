@@ -1,4 +1,4 @@
-To compile your asset changes to C# scripts, it is beneficial to do them all at once. Therefore if you open up the UVS Utilities Window, you will find a button that compiles all assets.
+To compile your asset changes to C# scripts, it is beneficial to do them all at once. Therefore if you open up the UVS Utilities Window, you will find a button that Compiles all **or** Selected assets. you can also use the [Compile Shortcuts](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Shortcuts)
 
 ![Compiler](https://user-images.githubusercontent.com/7036136/123704019-2fb11c00-d833-11eb-97c6-b991b6521739.png)
 
