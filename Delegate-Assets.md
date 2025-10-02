@@ -18,7 +18,7 @@ In the Project Window, right click and select `Visual Scripting > Community > De
 
 ### Generic Parameters
 
-If a type has generic parameters, you will be required to fill out each parameter or if you do not the Delegate will Compile with errors.
+If a type has generic parameters, you will be required to fill out each parameter, if you do not the Delegate will Compile with errors.
 
 <img width="475" height="323" alt="image" src="https://github.com/user-attachments/assets/531dcac6-17b9-4908-94b6-9ff65d132a8e" />
 
