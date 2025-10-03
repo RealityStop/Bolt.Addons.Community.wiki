@@ -83,6 +83,7 @@
 > > * [Size String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SizeString)
 > > * [Color String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ColorString)
 > > * [String Builder](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---StringBuilderUnit)
+> > * [Copy To Clipboard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CopyToClipboardUnit)
 >
 > # Documentation
 > > * [Comment](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CommentNode)
