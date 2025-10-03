@@ -72,8 +72,7 @@
 # Collections
 > * [Query Node](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---QueryNode)  
 > * [Random Element](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RandomElementNode)  
-> * [Random Numbers](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RandomNumbersv2)  
-> * [Multiline String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---MultilineStringNode)  
+> * [Random Numbers](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RandomNumbersv2)   
 > * [Create Array](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CreateArray)  
 > * [SetArrayItem](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SetArrayItem)  
 > * [GetArrayItem](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GetArrayItem)  
@@ -93,6 +92,7 @@
 > * [Counter](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CounterNode)  
 > * [Select Expose](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SelectExpose)  
 > * [Random String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RandomStringNode)  
+> * [Multiline String](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---MultilineStringNode) 
 
 # Documentation
 > * [Comment](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CommentNode)  
