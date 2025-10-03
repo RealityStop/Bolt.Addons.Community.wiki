@@ -85,6 +85,7 @@
 > > * [String Builder](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---StringBuilderUnit)
 > > * [Copy To Clipboard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CopyToClipboardUnit)
 > > * [Counter](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CounterNode)
+> > * [Select Expose](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SelectExpose)
 >
 > # Documentation
 > > * [Comment](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CommentNode)
