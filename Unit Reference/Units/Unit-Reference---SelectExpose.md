@@ -1,8 +1,8 @@
 # SelectExpose
 
-![UnitImage](Placeholder)
+<img width="628" height="492" alt="Select Expose" src="https://github.com/user-attachments/assets/f4c7a2be-bb66-4578-b22b-0ddbdcc2892e" />
 
-Custom node that exposes only the user-selected members of a type. This allows you to selectively expose fields or properties of a given type in your graph while filtering out unwanted members.
+Custom node that exposes only the user-selected members of a type. This allows you to selectively expose fields or properties of a given type in your graph while filtering out unwanted members. Uses the type builder window to allow constructing advanced Types.
 
 **Input Ports**
 
