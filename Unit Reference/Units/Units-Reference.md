@@ -39,11 +39,6 @@
 
 # Graphs
 > * [Machine Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Machine-Variables)  
-> * [Get Machine](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GetMachineNode)  
-> * [Get Machines](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GetMachinesNode)  
-> * [Get Machine Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GetMachineVariableNode)  
-> * [Set Machine Variable](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SetMachineVariableNode)  
-> * [Machine Is](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---MachineIsNode)  
 
 # Logic
 > * [Logic Params](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LogicParams)  
