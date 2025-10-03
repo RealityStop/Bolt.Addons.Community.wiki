@@ -1,6 +1,6 @@
 # Vector3ListAverage
 
-![UnitImage](Placeholder)
+<img width="265" height="145" alt="image" src="https://github.com/user-attachments/assets/16297267-886b-416b-b02c-60649605ecd4" />
 
 Calculates the average of a list of `Vector3` values.
 
