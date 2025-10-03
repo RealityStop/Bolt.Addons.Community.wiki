@@ -11,7 +11,7 @@ This section covers the custom editor windows included in **Bolt.Addons.Communit
 
 ## Editor Window View
 
-The **Editor Window View** lets you create custom Unity editor windows directly with **Visual Scripting**, without writing C# code manually.
+The **Editor Window View** lets you create custom Unity editor windows directly with **Visual Scripting**, without needing writing C# code.
 
 [Learn more about Editor Window View →](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Editor-Window---View)
 
