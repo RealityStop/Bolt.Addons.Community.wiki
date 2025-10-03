@@ -145,7 +145,7 @@ When inheriting a type, the **Required Info** section lists all members that mus
 Lists methods and properties you can override from the base type.
 
 ### Member Units
-On your graph, a new **CSharp** section appears in the fuzzy finder, giving you units for:  
+In your graph, a new **CSharp** section appears in the fuzzy finder, giving you units for:  
 - Inherited members  
 - Asset members (methods, properties, fields)  
 - Asset type (`typeof(CurrentAssetType)`)  
