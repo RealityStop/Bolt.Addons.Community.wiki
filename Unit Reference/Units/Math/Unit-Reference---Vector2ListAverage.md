@@ -1,6 +1,6 @@
 # Vector2ListAverage
 
-![UnitImage](Placeholder)
+<img width="261" height="165" alt="image" src="https://github.com/user-attachments/assets/69946064-142b-4a03-8e59-a2f288ef3b5c" />
 
 Calculates the average of a list of `Vector2` values.
 
