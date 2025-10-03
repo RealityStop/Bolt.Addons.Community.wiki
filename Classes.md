@@ -54,7 +54,7 @@ You can add **constructors, fields, properties, and methods**.
 
 #### Constructors
 - `Scope`  
-- `Initializer` type (`Base` or `This`)  
+- `Initializer type` (`Base` or `This`)  
 - `Parameters` (with option to use in initializer)  
 - `Body graph`  
 
