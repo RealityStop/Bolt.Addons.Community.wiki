@@ -35,14 +35,7 @@
 > * [Flow Reroute](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---FlowReroute)  
 > * [Value Reroute](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ValueReroute)  
 > * [Chance Flow](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ChanceFlow)  
-> * [Change Detect](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ChangeDetect)  
-> * [Base Method Call](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---BaseMethodCall)  
-> * [Base Property Getter](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---BasePropertyGetterUnit)  
-> * [Base Property Setter](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---BasePropertySetterUnit)  
-> * [Inherited Field](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---InheritedFieldUnit)  
-> * [Inherited Method Call](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---InheritedMethodCall)  
-> * [Snippet Control Source](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SnippetControlSourceUnit)  
-> * [Snippet Value Source](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SnippetValueSourceUnit)  
+> * [Change Detect](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ChangeDetect)   
 
 # Graphs
 > * [Machine Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Machine-Variables)  
@@ -60,7 +53,7 @@
 > * [Polarity](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Polarity)  
 > * [Between](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Between)  
 > * [Edge Trigger](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Edge-Trigger)  
-> * [Latch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Latch)  
+> * [Latch](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Latch)
 
 # Math
 > * [MathParamNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---MathParamNode)  
@@ -75,7 +68,11 @@
 > * [LogarithmicFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---LogarithmicFunctionOfRange)  
 > * [Reverse Linear](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReverseLinearFunction)  
 > * [Sigmoid](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunction)  
-> * [SigmoidFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunctionOfRange)  
+> * [SigmoidFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunctionOfRange)
+> * [Scalar List Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ScalarListAverage)
+> * [Scalar Vector2 Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector2ListAverage)
+> * [Scalar Vector3 Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector3ListAverage)
+> * [Scalar Vector4 Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector4ListAverage)  
 
 # Collections
 > * [Query Node](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---QueryNode)  
@@ -85,7 +82,6 @@
 > * [Create Array](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---CreateArray)  
 > * [SetArrayItem](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SetArrayItem)  
 > * [GetArrayItem](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GetArrayItem)  
-> * [Scalar List Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ScalarListAverage)  
 
 # Utility
 > * [As Unit](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---AsUnit)  
