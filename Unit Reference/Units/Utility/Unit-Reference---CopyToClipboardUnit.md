@@ -1,9 +1,8 @@
 # CopyToClipboardUnit
 
-![UnitImage](Placeholder)
+<img width="263" height="170" alt="CopyToClipboard" src="https://github.com/user-attachments/assets/f76a82a3-86d8-4e59-a113-dfb8576d1525" />
 
 The **Copy To Clipboard** node copies a string value to the system clipboard.  
-This is useful for quickly exporting text or data from your graph to use elsewhere, such as debugging messages or user interface feedback.
 
 **Input Ports**
 
