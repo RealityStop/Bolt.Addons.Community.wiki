@@ -26,6 +26,7 @@
 > > [Editor Windows](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Editor-Windows)
 > > * [Node Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Node-Creation-Wizard)
 > > * [Descriptor Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Descriptor-Creation-Wizard)
+> > * [Editor Window View](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Editor-Window-View)
 >
 > ***
 >
