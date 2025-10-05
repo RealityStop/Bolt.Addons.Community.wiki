@@ -1,6 +1,6 @@
 # ChanceFlow
 
-![UnitImage](Placeholder)
+<img width="261" height="173" alt="ChanceFlow" src="https://github.com/user-attachments/assets/bd2a3070-518a-4cf7-aadf-de0cf09665bc" />
 
 The **ChanceFlow** node triggers one of two outputs based on a given probability.  
 This allows you to add randomness or chance-based logic to your graphs.  
