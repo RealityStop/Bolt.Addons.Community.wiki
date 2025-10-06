@@ -1,7 +1,6 @@
 # Editor Window View
 
-The **Editor Window View** allows you to build Unity Editor windows using Visual Scripting graphs.  
-This means you can design and control your own tools without writing C# code.
+The **Editor Window View** allows you to build Unity Editor windows using Visual Scripting graphs.
 
 ---
 
