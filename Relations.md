@@ -29,7 +29,7 @@ Requirement, says two things:
 * When you get a Value Output port, you expect the use a Value Input port.
 ***
 
-For instance, with our Type Writer, we require both text and the delay to be assigned when we enter the start port. I'm going to take away the default values, else a value will always exist, just so you can see what happens.
+For instance, with our [Type Writer](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Wait-Units), we require both text and the delay to be assigned when we enter the start port.
 
 *If you would like to actually see what the relationships look like, you can turn on relation in the graph toolbar.*
 
