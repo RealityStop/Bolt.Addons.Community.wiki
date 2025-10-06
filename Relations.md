@@ -46,8 +46,8 @@ protected override void Definition()
     complete = ControlOutput("complete");
     exit = ControlOutput("exit");
 
-    Requirement(text, start);
-    Requirement(delay, start);
+    Requirement(text, start); // Start control input requires a value for text
+    Requirement(delay, start); // Start control input requires a value for delay
 }
 ```
 
@@ -79,9 +79,9 @@ protected override void Definition()
     Requirement(text, start);
     Requirement(delay, start);
     
-    Succession(start, exit);
-    Succession(start, typed);
-    Succession(start, complete);
+    Succession(start, exit); // Start will trigger exit
+    Succession(start, typed); // Start will trigger typed
+    Succession(start, complete); // Start will trigger complete
 }
 ```
 
@@ -98,7 +98,27 @@ This is the unit with **Succession**
 
 Assignment is the last type of error handling for our units. This states one simple thing. Entering a ControlInput port may cause the output port to be assigned a value. In our case, when we enter, we immediately start assigning, but it is not in charge of assigning the variable itself. The coroutine does this. Just for example purposes, here is what that looks like:
 
-`Assignment(start, current);`
+```csharp
+protected override void Definition()
+{
+    start = ControlInputCoroutine("start", WriteText);
+    text = ValueInput<string>("text");
+    delay = ValueInput<string>("delay");
+    current = ValueOutput<string>("current", (flow) => { return storedText; });
+    typed = ControlOutput("typed");
+    complete = ControlOutput("complete");
+    exit = ControlOutput("exit");
+
+    Requirement(text, start);
+    Requirement(delay, start);
+    
+    Succession(start, exit);
+    Succession(start, typed);
+    Succession(start, complete);
+
+    Assignment(start, current); // Start will assign current
+}
+```
 
 This is the unit without **Assignment**
 
