@@ -17,6 +17,7 @@ In addition, most nodes have moved under the /Community label in the Fuzzy Finde
 ## Version 2 brings the first of JasonJonesLASM
 
 Jason has had standing contributor access to the project for some time, but with this release he has put together the first feature package for the Community project: Return Events.  These have been featured in the Ludiq macro section for some time, but Jason upgraded them to custom units with variable argument counts and brought them to the project.  You'll find them in the **Events** package.
+
 ![](https://i.imgur.com/S7JRKIT.png)
 
 In addition, we've put together a small example scene to demonstrate the units, which you will also find in the list of binaries to download.  
@@ -34,4 +35,8 @@ All other changes will be automatic, but it WILL require a regenerate of the uni
 ## Deprecations
 Is Null has been obsoleted.  It is entirely replaceable with the Equals node under Logic (NOT object's Equals).
 
- ![](https://i.imgur.com/bGsk5a9.png) is now ![](https://i.imgur.com/Ji3v7qa.png) 
+![](https://i.imgur.com/bGsk5a9.png) 
+
+is now
+
+ ![](https://i.imgur.com/Ji3v7qa.png) 
