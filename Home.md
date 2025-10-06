@@ -38,7 +38,7 @@ Once installed, use **Regenerate Nodes** from the Visual Scripting settings to i
 
 ---
 
-## Table of Contents
+## Contents
 
 - [Units Reference](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference)  
 - [C# Generation](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Generation)  
