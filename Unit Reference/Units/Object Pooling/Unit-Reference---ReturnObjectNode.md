@@ -1,6 +1,6 @@
 # ReturnObjectNode
 
-![UnitImage](Placeholder)
+<img width="240" height="190" alt="ReturnObject" src="https://github.com/user-attachments/assets/38b2b647-c336-47f9-9bfb-80933268c73f" />
 
 Returns a specific object back to the specified object pool.
 
