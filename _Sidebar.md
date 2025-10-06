@@ -49,6 +49,4 @@
 > > * [Graph Functions](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Graph-Functions)
 >
 > ***
-> [Version 2.0](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Version-2.0-Released!)
->
-> ***
+[Version 2.0](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Version-2.0-Released!)
