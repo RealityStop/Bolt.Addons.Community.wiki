@@ -46,7 +46,7 @@
 > ***
 >
 > > [Tips & Tricks](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Tips-&-Tricks)
-> > * [Shortcuts](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Shortcuts)
+> > * [Shortcuts & Controls](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Shortcuts)
 > > * [Graph Functions](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Graph-Functions)
 >
 > ***
