@@ -118,10 +118,3 @@
 > * [Retrieve Object](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---RetrieveObjectNode)  
 > * [Return Object](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReturnObjectNode)  
 > * [Return All Objects](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReturnAllObjectsToPoolNode)  
-
-# Assets
-> * [Asset Type](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---AssetType)  
-> * [Asset Field](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---AssetFieldUnit)  
-> * [Asset Action](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---AssetActionUnit)  
-> * [Asset Func](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---AssetFuncUnit)  
-> * [Asset Method Call](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---AssetMethodCallUnit)  
