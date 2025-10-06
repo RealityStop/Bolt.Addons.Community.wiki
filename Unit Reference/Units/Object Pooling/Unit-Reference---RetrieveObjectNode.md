@@ -1,6 +1,6 @@
 # RetrieveObjectNode
 
-![UnitImage](Placeholder)
+<img width="209" height="166" alt="RetrieveObject" src="https://github.com/user-attachments/assets/4600f522-36de-4500-a0c9-115fc180ef33" />
 
 Retrieves an object from the specified object pool.
 
