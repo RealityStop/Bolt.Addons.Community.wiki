@@ -166,7 +166,7 @@ Lists all properties and methods that can be overridden from the base type.
 ### Member Units
 A new **CSharp** section appears in the fuzzy finder, giving you units for:  
 - Inherited members  
-- Asset-defined members (methods, properties, fields)  
+- Asset-defined members (`methods`, `properties`, `fields`)  
 - The asset type (`typeof(CurrentAssetType)`)
 
 ## See Also
