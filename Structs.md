@@ -153,7 +153,25 @@ public void Normalize()
 }
 ```
 
-5. Compile
+## Required Info
+- *Implement any info that the struct requires*
+
+<img width="478" height="90" alt="image" src="https://github.com/user-attachments/assets/8e91aafc-27ec-4156-9f91-9d5fce50f992" />
+
+Graph:
+
+<img width="725" height="512" alt="image" src="https://github.com/user-attachments/assets/1a7d5703-a743-425f-8190-b8f19ea2ebf4" />
+
+Example result:
+
+```csharp
+public bool Equals(Vector2D other)
+{
+    return (X == other.X && Y == other.Y);
+}
+```
+
+# 5. Compile
 
 Compile your struct using C# Preview or `Addons → Compile Selected`.
 This generates a valid .cs file that behaves like a standard Unity struct.
@@ -170,7 +188,7 @@ namespace Game.Math
 {
     [Serializable]
     [IncludeInSettings(true)]
-    public struct Vector2D : IEquatable<Vector2>
+    public struct Vector2D : IEquatable<Vector2D>
     {
         public float X;
         public float Y;
@@ -194,6 +212,12 @@ namespace Game.Math
             float length = Magnitude;
             X = (X / length);
             Y = (Y / length);
+        }
+
+        public bool Equals(Vector2D other)
+        {
+            
+            return (X == other.X && Y == other.Y);
         }
     }
 }
