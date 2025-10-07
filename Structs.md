@@ -56,7 +56,7 @@ In the Project window:
 | Option | Description |
 |---------|--------------|
 | **Scope** | Access modifier (e.g., `public`). |
-| **Initializer Type** | `This` (structs cannot call `base()`). |
+| **Initializer Type** | `None` or `This` (structs cannot call `base()`). |
 | **Parameters** | Define constructor parameters. |
 | **Body Graph** | Optional FlowGraph for constructor logic. |
 
