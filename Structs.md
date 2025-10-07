@@ -24,33 +24,41 @@ In the Project window:
 
 ---
 
-### 2. Configure Struct Info
-- **Title** – The name of your struct (e.g., `Vector2D`)  
-- **Category** – The namespace for this struct (e.g., `Game.Math`)  
-- **Attributes** – Add struct-level attributes such as `[Serializable]` or `[IncludeInSettings(true)]`  
-- **Interfaces** – Add interfaces that this struct implements (e.g., `IEquatable<T>`)  
+### 2. Struct Info
+
+| Setting | Description |
+|----------|--------------|
+| **Title** | The name of the struct (e.g., `Vector2D`). |
+| **Category** | The namespace where the struct will be placed (e.g., `Game.Math`). |
+| **Attributes** | Struct-level attributes like `[Serializable]` or `[IncludeInSettings(true)]`. |
+| **Interfaces** | Interfaces that the struct implements (e.g., `IEquatable<T>`). |
 
 <img width="484" height="303" alt="image" src="https://github.com/user-attachments/assets/65ed157c-a557-46b5-a176-0c2bbf0a51d1" />
 
 ---
 
 ### 3. Options
-- `Serialized` → Adds `[Serializable]` to the struct  
-- `Inspectable` → Adds `[Inspectable]` to make it visible in the Inspector  
-- `Include In Settings` → Adds `[IncludeInSettings(true)]`  
-- `Flag for Defined Event Filtering` → Implements `IDefinedEvent` for Defined Event filtering  
-- `Interfaces` → Add one or more interfaces to implement  
+
+| Option | Description |
+|---------|--------------|
+| **Serialized** | Adds `[Serializable]`. |
+| **Inspectable** | Adds `[Inspectable]`. |
+| **Include In Settings** | Adds `[IncludeInSettings(true)]`. |
+| **Flag for Defined Event Filtering** | Implements `IDefinedEvent` for Defined Event filtering. |
+| **Interfaces** | Add one or more interfaces to implement. |
 
 ---
 
 ### 4. Define Members
 
 #### Constructors
-You can define multiple constructors with:
-- `Scope` (e.g., `public`)  
-- `Initializer Type` (`This` only)  
-- `Parameters` with optional default values  
-- Optional **FlowGraph** logic  
+
+| Option | Description |
+|---------|--------------|
+| **Scope** | Access modifier (e.g., `public`). |
+| **Initializer Type** | `This` (structs cannot call `base()`). |
+| **Parameters** | Define constructor parameters. |
+| **Body Graph** | Optional FlowGraph for constructor logic. |
 
 <img width="480" height="472" alt="image" src="https://github.com/user-attachments/assets/b5034d4f-feca-4605-8e9b-b29d0a765843" />
 
@@ -71,11 +79,14 @@ public Vector2D(float x, float y)
 Add variables directly to the struct.  
 Each field can have:
 
-- `Scope`  
-- `Modifier`
-- `Name`  
-- `Type`  
-- `Attributes`  
+| Option | Description |
+|---------|--------------|
+| **Scope** | Access modifier (e.g., `public`, `private`). |
+| **Modifier** | Optional modifier like `static`. |
+| **Name** | The field or property name. |
+| **Type** | The data type. |
+| **Default Value** | Optional default initializer. |
+| **Attributes** | Optional field or property attributes. |
 
 <img width="481" height="412" alt="image" src="https://github.com/user-attachments/assets/5bfc732c-1dc9-4e49-b69a-3c06e99a2f83" />
 
@@ -92,12 +103,11 @@ Properties can include getter and setter FlowGraphs, letting you define custom l
 
 Options include:
 
-- `Scope`
-- `Modifier`
-- `Name`
-- `Type`
-- `Get / Set toggles`
-- `Attributes`
+| Option | Description |
+|---------|--------------|
+| **Getter / Setter FlowGraphs** | Optional logic for custom get/set. |
+| **Getter Scope** | Access level for the getter. |
+| **Setter Scope** | Access level for the setter. |
 
 <img width="468" height="238" alt="image" src="https://github.com/user-attachments/assets/4fa333e2-d36c-4519-bdbb-63532281f57d" />
 
@@ -118,13 +128,15 @@ public float Magnitude
 
 Add custom struct methods with parameters, return types, and logic graphs.
 
-- `Scope`
-- `Modifier`
-- `Name`
-- `Return Type`
-- `Parameters`
-- `Body Graph (optional logic)`
-- `Attributes`
+| Option | Description |
+|---------|--------------|
+| **Scope** | Access modifier. |
+| **Modifier** | Optional method modifier. |
+| **Name** | The method name. |
+| **Return Type** | The return type (e.g., `void`, `int`). |
+| **Parameters** | The list of input parameters. |
+| **Body Graph** | The FlowGraph used for logic. |
+| **Attributes** | Optional method attributes. |
 
 ![Method](https://i.imgur.com/wxliAhD.png)
 
