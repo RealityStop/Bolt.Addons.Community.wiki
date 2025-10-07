@@ -8,7 +8,7 @@ Instead of writing code manually, you can visually construct **classes**, **stru
 ## Overview
 
 The system bridges Unity Visual Scripting with actual C# code.  
-Every asset you create such as a [ClassAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Classes), [StructAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Structs), [InterfaceAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Interfaces), [EnumAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Enums) or [DelegateAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegates) represents a real C# type that can be compiled, saved, and used anywhere in your Unity project.
+Every **CodeAsset** you create such as a [ClassAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Classes), [StructAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Structs), [InterfaceAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Interfaces), [EnumAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Enums) or [DelegateAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegates) represents a real C# type that can be compiled, saved, and used anywhere in your Unity project.
 
 Once compiled, these generated types behave just like any other script:  
 they can be referenced, instantiated, and interacted with by both Visual Scripting and traditional C# scripts.
