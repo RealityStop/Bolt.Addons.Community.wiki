@@ -4,9 +4,9 @@ This section covers the custom editor windows included in **Bolt.Addons.Communit
 
 ## Available Windows
 
-* [Utility Window](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Editor-Window---Utility-Window)
-* [Node Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Editor-Window---Node-Creation-Wizard)  
-* [Descriptor Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Editor-Window---Descriptor-Creation-Wizard)  
+* [Utility Window](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Utility-Window)
+* [Node Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Node-Creation-Wizard)  
+* [Descriptor Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Descriptor-Creation-Wizard)  
 
 ---
 
