@@ -18,6 +18,7 @@
 > > * [Enums](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Enums)
 > > * [Classes](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Classes)
 > > * [Structs](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Structs)
+> > * [Interfaces](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Interfaces)
 > > * [Delegates](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Delegates)
 > > * [Compiler](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Compiler)
 >
