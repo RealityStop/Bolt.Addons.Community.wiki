@@ -82,7 +82,7 @@ Example:
 | Option | Description |
 |---------|--------------|
 | **Scope** | Access modifier (e.g., `public`, `private`). |
-| **Modifier** | Optional modifier like `static` or `readonly`. |
+| **Modifier** | Optional modifier like `static`. |
 | **Name** | The field or property name. |
 | **Type** | The data type. |
 | **Default Value** | Optional default initializer. |
