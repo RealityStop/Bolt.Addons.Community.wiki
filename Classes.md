@@ -172,5 +172,5 @@ A new **CSharp** section appears in the fuzzy finder, giving you units for:
 ## See Also
 
 - [C# Generation](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Generation)
-- [Struct Asset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Struct)
+- [StructAsset](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Structs)
 - [C# Preview Window](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Preview)
