@@ -66,7 +66,7 @@ You can add **constructors, fields, properties,** and **methods**.
 | Option | Description |
 |---------|--------------|
 | **Scope** | Access modifier (e.g., `public`). |
-| **Initializer Type** | Chooses between `None`, `Base` or `This`. |
+| **Initializer Type** | Choose between `None`, `Base` or `This`. |
 | **Parameters** | Defines constructor parameters. |
 | **Body Graph** | Adds logic via FlowGraph. |
 
