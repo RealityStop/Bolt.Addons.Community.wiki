@@ -187,6 +187,12 @@ namespace Game.Math
 }
 ```
 
+## Member Units
+A new CSharp section appears in the fuzzy finder, giving you units for:
+
+Asset-defined members (`methods`, `properties`, `fields`)
+The asset type (`typeof(CurrentAssetType)`)
+
 ## See Also
 
 - [C# Generation](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Generation)
