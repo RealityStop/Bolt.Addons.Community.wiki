@@ -11,4 +11,4 @@ The ReturnEvent unit starts a custom event flow and prepares data to return valu
 
 **Output Ports**
 
-* **eventData** : Provides a `ReturnEventData` wrapper containing references and argument values necessary for returning to the original trigger.
+* **eventData** : Provides a `ReturnEventData` wrapper containing references and argument values necessary for returning to the original trigger. Should be connected directly to the EventReturn.
