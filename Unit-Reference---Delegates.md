@@ -6,4 +6,4 @@ To use a delegate, right click to open the Fuzzy Finder. All delegates can be fo
 
 # Example
 
-![Delegates](https://i.imgur.com/ShuZqau.png)
+![Delegates](https://i.imgur.com/CmRkhBE.png)
