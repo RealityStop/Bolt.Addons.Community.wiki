@@ -1,9 +1,9 @@
 # Events
 > [DefinedEvents](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference-DefinedEvents)  
-> * [DefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DefinedEventNode)  
-> * [TriggerDefinedEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerDefinedEvent)  
-> * [GlobalDefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GlobalDefinedEventNode)  
-> * [TriggerGlobalDefinedEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerGlobalDefinedEvent)  
+> > * [DefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DefinedEventNode)  
+> > * [TriggerDefinedEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerDefinedEvent)  
+> > * [GlobalDefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GlobalDefinedEventNode)  
+> > * [TriggerGlobalDefinedEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerGlobalDefinedEvent)  
 > * [ReturnEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ReturnEvent)  
 > * [EventReturn](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---EventReturn)  
 > * [TriggerReturnEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerReturnEvent)  
