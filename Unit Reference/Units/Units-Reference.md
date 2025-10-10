@@ -1,4 +1,5 @@
 # Events
+> [DefinedEvents](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference-DefinedEvents)  
 > * [DefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---DefinedEventNode)  
 > * [TriggerDefinedEvent](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---TriggerDefinedEvent)  
 > * [GlobalDefinedEventNode](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---GlobalDefinedEventNode)  
