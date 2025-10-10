@@ -12,10 +12,10 @@ It supports multiple arguments, which can be formatted into a string using the *
 
 **Input Ports**
 
-* **format** : The format string used to compose the message with the provided arguments.
+* **format** : The format string used to compose the message with the provided.
 * **input** : The control flow input that triggers the log.
 
-* **Arg_0 ... Arg_9** : Optional arguments used in the formatted log message (generated based on **argumentCount**).
+* **Arguments** : Optional arguments used in the formatted log message.
 
 **Output Ports**
 
