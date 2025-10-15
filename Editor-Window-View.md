@@ -23,7 +23,7 @@ The **Editor Window View** allows you to build Unity Editor windows using Visual
 2. Create an **Editor Window Asset** from the Project tab:  
    `Right Click > Create > Visual Scripting > Community > Editor`  
 
-   ![Create Window Asset](https://i.imgur.com/cfae0b3.png)
+   ![Create Window Asset](https://i.imgur.com/A7oU70B.png)
 
 3. Create **window variables** to store data.  
    After creation, they can be found in:  
