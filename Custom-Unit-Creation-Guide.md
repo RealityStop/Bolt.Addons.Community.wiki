@@ -23,6 +23,6 @@ Each section focuses on a specific type of unit or concept, giving you practical
 
 ## How to Use This Guide
 Start with **Storing Data** to learn the basics, then move through the other sections depending on what kind of units you want to create.  
-You can create the initial node using the [**Node Creation Wizard**](Node-Creation-Wizard) the follow the guide to add logic for the Unit.
+You can create the initial node using the [**Node Creation Wizard**](Node-Creation-Wizard) then follow the guide to add logic for the Unit.
 
 Once you are done if you want you can add documentation for your Unit using the [**Descriptor Creation Wizard**](Descriptor-Creation-Wizard)
