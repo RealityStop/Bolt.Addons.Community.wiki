@@ -31,7 +31,7 @@ Once installed, use **Regenerate Nodes** from the Visual Scripting settings to i
    A wide range of built-in units covering logic, math, events, control, collections, utility, string manipulation, time, editor integration, and more.
 
 2. **Asset Generators**  
-   Tools like `ClassAsset`, `NodeCreationWizard`, and `DescriptorCreationWizard` let you visually compose classes, custom nodes, and descriptors which are then generated into C#.
+   Tools like `CodeAssets`, `NodeCreationWizard`, and `DescriptorCreationWizard` let you visually compose classes, custom nodes, and descriptors which are then generated into C#.
 
 3. **Utilities & Helpers**  
    Graph utilities, editor integrations, and helpers to simplify workflows.
