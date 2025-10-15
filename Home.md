@@ -9,7 +9,7 @@ Welcome to the **Bolt.Addons.Community** wiki! This documentation provides compr
 Bolt.Addons.Community is a community-driven extension for Unity Visual Scripting (Bolt), providing:
 
 - Additional nodes, mathematics, control, collections, events, etc.  
-- Tools and assets for generating C# code. (classes, custom nodes, descriptors)  
+- Tools and assets for generating C# code. ([UVS to C#](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Generation), [custom nodes](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Node-Creation-Wizard), [descriptors](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Descriptor-Creation-Wizard))  
 - Utilities to streamline graph workflows and editor integration  
 - Support for maintaining, organizing, and extending your visual scripting environment
 
