@@ -107,9 +107,7 @@ Result: Your node now shows the custom title, subtitle, icon, and port labels in
 
 ## Tips
 
-- Place generated descriptors in an `Editor` folder to ensure Unity recognizes them correctly.  
+- Place generated descriptors in an `Editor` folder to ensure Visual Scripting recognizes them correctly.  
 - Use **Error State** text with placeholders like `{message}` or `{stacktrace}` to automatically show exception details.  
-- Keep summaries short but descriptive to make the fuzzy finder more user-friendly.  
-- If no customization is provided, the wizard will generate fallback values.
 
 ---
