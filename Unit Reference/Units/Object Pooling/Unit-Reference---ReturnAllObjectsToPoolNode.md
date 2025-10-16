@@ -1,6 +1,6 @@
 # ReturnAllObjectsToPoolNode
 
-<img width="214" height="168" alt="ReturnAll" src="https://github.com/user-attachments/assets/308bc6a5-cfcf-44d4-ab82-d0714ecea508" />
+<img width="194" height="167" alt="image" src="https://github.com/user-attachments/assets/e0274b5e-815c-4181-82c0-4696d4e203ed" />
 
 Returns all objects back to the specified object pool.
 
