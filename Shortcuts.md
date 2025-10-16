@@ -16,7 +16,7 @@ Here you will find a quick cheat sheet of all shortcuts added with the Community
 ### Requires Selection
 * Open Surround with Commands - **[** Ctrl + Shift + T **]**
 * Create Comment with Connections - **[** Ctrl + "/" + "/" **]**
-* Move Selected Units - **[** ←, →, ↑, ↓ **]**
+* Move Selected Units - **[** Ctrl + ←, →, ↑, ↓ **]**
 * **Single Unit only**
   * Cycle through All Ports - **[** Ctrl/Cmd + ← or → **]**  
   * Cycle through Control Ports - **[** Shift + ← or → **]**  
