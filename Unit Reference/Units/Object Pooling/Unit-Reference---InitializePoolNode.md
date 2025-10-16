@@ -1,6 +1,6 @@
 # InitializePoolNode
 
-<img width="278" height="239" alt="InitializePool" src="https://github.com/user-attachments/assets/c5ee2749-6630-46b5-9599-0df5940b47f0" />
+<img width="237" height="210" alt="image" src="https://github.com/user-attachments/assets/e1e4161e-2874-4ef3-819e-b92174cefaea" />
 
 The **Initialize Pool** node sets up a new object pool for a specified prefab.  
 It allows configuring the initial pool size and optionally assigning a custom parent GameObject for organizational purposes.
