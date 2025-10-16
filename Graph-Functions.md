@@ -4,12 +4,12 @@ Simply create a graph variable. Any name is fine. It's beneficial to give some s
 
 Place an On Enable into Once and set the function variable to the Delegate Value Output port. This will allow for an easy setup phase, that only occurs one time. 
 
-<img width="639" height="437" alt="image" src="https://github.com/user-attachments/assets/dbfb5055-704f-461c-ba55-336836d5876d" />
+![FunctionExample](https://i.imgur.com/iAWjZ51.png)
 
-<img width="331" height="157" alt="image" src="https://github.com/user-attachments/assets/563b39d8-5d27-41d1-8565-ae5033c28d03" />
+<img width="331" height="173" alt="image" src="https://github.com/user-attachments/assets/02d6fb46-d799-43f4-b96c-ebd726161704" />
 
 The first time a value is retrieved from this port, it is initialized, setting up the wrapper instance. Therefore we must do this in the graph. That's it.
 
 You will end up with variables that act like class functions.
 
-<img width="606" height="428" alt="image" src="https://github.com/user-attachments/assets/60d3f1b3-144a-419a-ada1-1cc4345c415d" />
+<img width="549" height="301" alt="image" src="https://github.com/user-attachments/assets/9b878c98-2596-460b-8141-86891e44d98c" />
