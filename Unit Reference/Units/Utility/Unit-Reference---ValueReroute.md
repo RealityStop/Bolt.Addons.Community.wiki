@@ -16,4 +16,4 @@ A utility unit that simply passes a value from its input to its output, acting a
 
 **Properties**
 
-* **SnapToGrid** : Determines whether the reroute node automatically snaps to the grid for alignment in the graph. *Overrides the SnapToGrid value in Visual Scripting's preferences.*
+* **SnapToGrid** : Determines whether the reroute node automatically snaps to the grid for alignment in the graph. *Overrides the SnapToGrid value set in Visual Scripting's preferences.*
