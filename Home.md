@@ -19,7 +19,13 @@ The package is open source and welcomes contributions, issue reports, and featur
 
 ## Installation
 
-You can add Bolt.Addons.Community either via the Unity Package Manager or by manually editing your `manifest.json`. [More Info](https://github.com/RealityStop/Bolt.Addons.Community?tab=readme-ov-file#installing).
+You can add Bolt.Addons.Community either via the Unity Package Manager with this link:
+
+```
+https://github.com/RealityStop/Bolt.Addons.Community.git
+```
+
+or by manually editing your `manifest.json`. [More info here](https://github.com/RealityStop/Bolt.Addons.Community?tab=readme-ov-file#installing).
 
 Once installed, use **Regenerate Nodes** from the Visual Scripting settings to include the new units in your project.
 
