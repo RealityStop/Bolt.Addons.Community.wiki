@@ -9,7 +9,7 @@ The `TriggerAssetCustomEvent` unit triggers a custom event on a specified `Scrip
 * **enter** : The Control Input that triggers the event.
 * **asset** : The `ScriptGraphAsset` where the custom event will be triggered.
 * **name** : The name of the custom event to trigger.
-* **arg 0…arg N** : Optional arguments passed to the custom event, depending on the `Count` setting.
+* **arguments** : Optional arguments passed to the custom event, depending on the `Count` setting.
 
 **Output Ports**
 
