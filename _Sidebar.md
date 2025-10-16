@@ -11,7 +11,7 @@
 > > * [Documentation](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference#Documentation)
 > > * [Time](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference#Time)
 > > * [Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference#Variables)
-> > * [Variables](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference#Pooling)
+> > * [Pooling](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Units-Reference#Pooling)
 > ***
 >
 > > [C# Generation](https://github.com/RealityStop/Bolt.Addons.Community/wiki/C%23-Generation)
