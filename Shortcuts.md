@@ -12,6 +12,7 @@ Here you will find a quick cheat sheet of all shortcuts added with the Community
 ### Normal
 * Create Comment - **[** Ctrl + "/" + "/" **]**
 * Cycle through Graph Elements - **[** Ctrl + Tab **]**
+* Pan Graph - **[** ←, →, ↑, ↓ **]**
 
 ### Requires Selection
 * Open Surround with Commands - **[** Ctrl + Shift + T **]**
