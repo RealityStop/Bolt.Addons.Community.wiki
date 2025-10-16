@@ -18,7 +18,7 @@ Here you will find a quick cheat sheet of all shortcuts added with the Community
 * Create Comment with Connections - **[** Ctrl + "/" + "/" **]**
 * Move Selected Units - **[** Ctrl + ←, →, ↑, ↓ **]**
 * **Single Unit only**
-  * Cycle through All Ports - **[** Ctrl/Cmd + ← or → **]**  
+  * Cycle through All Ports - **[** ← or → **]**  
   * Cycle through Control Ports - **[** Shift + ← or → **]**  
   * Cycle through Value Ports - **[** Alt + ← or → **]**  
 
