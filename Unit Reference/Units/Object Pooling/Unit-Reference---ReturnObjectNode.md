@@ -1,6 +1,6 @@
 # ReturnObjectNode
 
-<img width="240" height="190" alt="ReturnObject" src="https://github.com/user-attachments/assets/38b2b647-c336-47f9-9bfb-80933268c73f" />
+<img width="212" height="183" alt="image" src="https://github.com/user-attachments/assets/fdd3aa3d-758b-46be-a852-b76c632c8403" />
 
 Returns a specific object back to the specified object pool.
 
