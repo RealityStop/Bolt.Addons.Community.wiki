@@ -48,7 +48,7 @@ In the Project window:
 | **Include In Settings** | Adds `[IncludeInSettings(true)]`. |
 | **Flag for Defined Event Filtering** | Marks this class for Defined Event nodes. |
 | **ScriptableObject** | Makes the class inherit from `ScriptableObject`. |
-| **Inherits Type** | Allows the class to inherit from another type. |
+| **Inherits Type** | Allows the class to inherit from another type. *Unless ScriptableObject is enabled.* |
 | **Interfaces** | Adds a list of interfaces to implement. |
 
 <img width="479" height="229" alt="image" src="https://github.com/user-attachments/assets/0cb44348-9fdd-4574-882b-1a883452c694" />
