@@ -1,7 +1,7 @@
 # ClassAsset
 
 The **ClassAsset** lets you design C# classes directly inside Unity using Visual Scripting.  
-You can define fields, properties, methods, constructors, inheritance, and interfaces — all visually, without writing code.
+You can define fields, properties, methods, constructors, inheritance, and interfaces all visually, without writing code.
 
 ---
 
