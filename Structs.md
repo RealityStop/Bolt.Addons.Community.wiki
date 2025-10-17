@@ -31,7 +31,6 @@ In the Project window:
 | **Title** | The name of the struct (e.g., `Vector2D`). |
 | **Category** | The namespace where the struct will be placed (e.g., `Game.Math`). |
 | **Attributes** | Struct-level attributes like `[Serializable]` or `[IncludeInSettings(true)]`. |
-| **Interfaces** | Interfaces that the struct implements (e.g., `IEquatable<T>`). |
 
 <img width="484" height="303" alt="image" src="https://github.com/user-attachments/assets/65ed157c-a557-46b5-a176-0c2bbf0a51d1" />
 
@@ -45,7 +44,7 @@ In the Project window:
 | **Inspectable** | Adds `[Inspectable]`. |
 | **Include In Settings** | Adds `[IncludeInSettings(true)]`. |
 | **Flag for Defined Event Filtering** | Implements `IDefinedEvent` for Defined Event filtering. |
-| **Interfaces** | Add one or more interfaces to implement. |
+| **Interfaces** | Interfaces that the struct implements (e.g., `IEquatable<T>`). |
 
 ---
 
