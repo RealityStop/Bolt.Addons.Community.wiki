@@ -37,7 +37,7 @@ The wizard lets you add and configure **Control** and **Value** ports.
 ### Control Inputs
 - Trigger execution into your node.  
 - You can define a **Name**, an optional **Method Name**, and whether the port label should be hidden.  
-- Each control input automatically generates a stub method you can fill in with custom logic.  
+- Each control input automatically generates a method you can fill in with custom logic.  
 
 ### Control Outputs
 - Trigger execution out of your node.  
@@ -69,7 +69,7 @@ When you’re ready, click **Create**.
 2. The wizard will generate a full C# template for your node, including:
    - Port fields (`ControlInput`, `ControlOutput`, `ValueInput`, `ValueOutput`)  
    - A `Definition()` method that wires up the ports  
-   - Method stubs for control inputs and value outputs that require logic  
+   - Methods for control inputs and value outputs that require logic  
 
 3. Unity will recompile, and the node will be available in Visual Scripting.  
 
