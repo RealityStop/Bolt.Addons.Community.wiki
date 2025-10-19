@@ -54,5 +54,3 @@ Once installed, use **Regenerate Nodes** from the Visual Scripting settings to i
 - [Tips & Tricks](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Tips-&-Tricks)  
 
 ---
-
-We hope this wiki helps you get the most out of Bolt.Addons.Community. Let’s build great graphs together!  
