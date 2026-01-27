@@ -22,8 +22,6 @@ You can define fields, properties, methods, constructors, inheritance, and inter
 In the Project window:  
 `Create → Visual Scripting → Community → Code → Class`
 
-<img width="967" height="621" alt="Screenshot 2025-09-30 201649" src="https://github.com/user-attachments/assets/8e631357-fdc3-4f2a-ab5e-cd83d1e493f5" />
-
 ---
 
 ### 2. Class Info
