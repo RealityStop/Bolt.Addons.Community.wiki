@@ -116,6 +116,7 @@ public class MyCustomNode : Unit
 
     public float GetResult(Flow flow)
     {
-        return flow.GetValue<float>(input) * 2f;
+        // Custom logic
+        return 0f;
     }
 }
