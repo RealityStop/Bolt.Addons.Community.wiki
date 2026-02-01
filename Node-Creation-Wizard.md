@@ -1,7 +1,7 @@
 # Node Creation Wizard
 
 The **Node Creation Wizard** is a Unity Editor window included with Community Addons that helps you quickly create custom Visual Scripting nodes without writing all the boilerplate code by hand.  
-It lets you define ports, types, and logic structure, and then generates a C# script that can be compiled into a new unit. You will still have to add the logic for your unit manually in the script.
+It lets you define ports and types, and then generates a C# script that can be compiled into a new unit. You will still have to add the logic for your unit manually in the script.
 
 ---
 
