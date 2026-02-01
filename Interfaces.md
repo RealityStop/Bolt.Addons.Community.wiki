@@ -1,7 +1,7 @@
 # Interface Asset
 
 The **Interface Asset** allows you to define and generate C# interfaces without the need to write C# manually.  
-It provides an easy-to-use way to design interfaces, their properties, and methods — and have them automatically converted into valid C# code.
+It provides an easy-to-use way to design interfaces, their properties, and methods and have them automatically converted into valid C# code.
 
 ---
 
