@@ -35,7 +35,7 @@ You can switch search logic via the dropdown in the toolbar:
 The top bar contains the search field, the **Search** trigger button, and the **Search Mode** toggle. Pressing `Enter` or clicking Search will refresh the results list.
 
 ### 2. Results List
-Displays a cached list of matches including:
+Displays a list of matches including:
 - **Icon**: Visual representation of the object type.
 - **Path**: Shows the breadcrumb path of where the node is located (Group > Graph).
 - **Depth**: Indicates how nested the node is within subgraphs.
