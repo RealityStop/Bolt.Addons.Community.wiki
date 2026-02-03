@@ -12,7 +12,7 @@
 
 ---
 
-## Opening the Window
+# Opening the Window
 
 The Node Finder can be accessed in several ways:
 1. **Menu Bar**: Navigate to `Window > Community Addons > Node Finder`.
@@ -54,5 +54,5 @@ The Node Finder uses a provider-based architecture. You can extend its functiona
 > [!NOTE]
 > The Node finder will search through All assets and **Loaded** scenes depending on the Selected Graph providers.
 
-##### Advanced search
+## Advanced search
 In the window you can click on the ? button it will give you all the info you need on how use advanced search.
