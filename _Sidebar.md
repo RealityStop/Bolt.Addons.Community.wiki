@@ -30,6 +30,7 @@
 > > * [Node Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Node-Creation-Wizard)
 > > * [Descriptor Creation Wizard](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Descriptor-Creation-Wizard)
 > > * [Editor Window View](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Editor-Window-View)
+> > * [Node Finder](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Node-Finder)
 >
 > ***
 >
