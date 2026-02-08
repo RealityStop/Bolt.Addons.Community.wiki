@@ -66,9 +66,9 @@
 > * [Sigmoid](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunction)  
 > * [SigmoidFunctionOfRange](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---SigmoidFunctionOfRange)
 > * [Scalar List Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---ScalarListAverage)
-> * [Scalar Vector2 Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector2ListAverage)
-> * [Scalar Vector3 Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector3ListAverage)
-> * [Scalar Vector4 Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector4ListAverage)  
+> * [Vector2 List Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector2ListAverage)
+> * [Vector3 List Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector3ListAverage)
+> * [Vector4 List Average](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---Vector4ListAverage)  
 
 # Collections
 > * [Query Node](https://github.com/RealityStop/Bolt.Addons.Community/wiki/Unit-Reference---QueryNode)  
