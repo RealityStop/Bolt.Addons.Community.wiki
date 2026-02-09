@@ -25,4 +25,4 @@ Now you can select your argument or select the empty argument to manually assign
 
 <img width="221" height="155" alt="image" src="https://github.com/user-attachments/assets/48d4755b-404e-4364-8b74-5fea275c28f3" />
 
-You should now have a read to use Graph Snippet.
+You should now have a ready to use Graph Snippet.
