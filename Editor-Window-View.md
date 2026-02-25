@@ -36,9 +36,6 @@ The **Editor Window View** allows you to build Unity Editor windows using Visual
 
 5. Design your UI using available nodes such as `GUILayout` for basic controls.  
    - For most cases, you’ll also want to add `GUIContent` to the Type Options.  
-   - For extra utilities (e.g., styling/layout helpers), add:  
-     * `Bolt.Addons.Community.Editor` in the **Node Library**  
-     * `HUMEditor` in the **Type Options**  
 
    ![Graph](https://i.imgur.com/vhqpQjL.png)
 
@@ -46,12 +43,5 @@ The **Editor Window View** allows you to build Unity Editor windows using Visual
    Your graph now becomes a fully functional editor window that updates in real time.  
 
    ![Result](https://i.imgur.com/RSmeGgj.png)
-
----
-
-## Notes
-
-* `GUILayout` + `GUIContent` cover most UI basics.  
-* For advanced editor utilities, add `Bolt.Addons.Community.Editor` and `HUMEditor` to your graph setup.  
 
 ---
